@@ -1,4 +1,4 @@
-# Crossword Engine That Learns
+# Crossword Engine 
 
 An autonomous two-agent AI system that converts daily real-world news into valid, connected **9×9 crosswords** (8 words) and **self-improves its difficulty policy** across 5 training rounds using gameplay feedback from 3 fixed player personas.
 
