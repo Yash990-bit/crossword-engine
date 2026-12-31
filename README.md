@@ -1,27 +1,90 @@
-# crossword-engine
+# Crossword Engine That Learns
 
-Self-improving news crossword engine and fixed 3-persona player simulator.
+An autonomous two-agent AI system that converts daily real-world news into valid, connected **9×9 crosswords** (8 words) and **self-improves its difficulty policy** across 5 training rounds using gameplay feedback from 3 fixed player personas.
 
-## Current Implementation Status
-- **Step 1 (Completed):** Assignment audit, architecture, and implementation roadmap (`docs/`).
-- **Step 2 (Completed):** Python project configuration (`pyproject.toml`), Pydantic v2 schemas (`schemas/puzzle.py`, `schemas/policy.py`), validator wrapper (`evaluation/validator.py`), and 40 unit tests.
-- **Step 3 (Completed, offline):** Real news collection (`news/`), Guardian Open Platform provider, HTML/JSON-LD article extraction, exact publication-date verification, deterministic topic classification, deduplication, atomic JSON storage, and CLI (`news/cli.py`).
-- **Step 4 (Completed, offline):** AI Crossword Creator Agent (`agents/`), Gemini structured-output LLM provider, deterministic evidence grounding, prompt-injection delimiters, candidate ranking, atomic candidate storage (`data/candidates/`), and Creator CLI (`agents/creator_cli.py`).
-- **Step 5 (Completed):** Deterministic 9×9 Crossword Grid Engine (`crossword/`), backtracking, reading-order numbering, connectivity, accidental-entry prevention, layout scoring, `GridSolution` schema (`schemas/grid_solution.py`), and CLI (`crossword/cli.py`).
-- **Step 6 (Completed, offline):** Fixed 3-persona Player Agent (`agents/personas.py`, `player_view.py`, `persona_context.py`, `player.py`, `player_session.py`, `player_runner.py`, `puzzle_assembler.py`, `player_cli.py`) with strict answer-key isolation, miss-streak/give-up enforcement (`3`, `4`, `6`), and final `Puzzle` assembly passing `check_puzzle.py`.
-- **Steps 7–8 (Not Yet Implemented):** Gameplay Evaluator, Learning Controller, 5-round training, and 3-puzzle final evaluation.
+---
 
-## Running CLIs, Validator & Tests
+## Architecture
+
+```text
+Guardian API (Historical News)
+        │
+        ▼
+Creator Agent (Gemini + Evidence Grounding) ◄──── CreatorPolicy (policies/creator_policy.json)
+        │                                                   ▲
+        ▼                                                   │
+Deterministic 9×9 Grid Engine (Backtracking CSP)            │
+        │                                                   │
+        ▼                                                   │
+Strict Isolation Boundary (No Answer Key, Topic-Filtered)   │
+        │                                                   │
+        ▼                                                   │
+3 Fixed Player Personas (Sports: 3, Ent: 4, CA: 6 misses)   │
+        │                                                   │
+        ▼                                                   │
+Evaluator & LearningController ─────────────────────────────┘
+        │
+        ▼
+logs/improvement_log.jsonl + submission/
+```
+
+### Key Design Choices
+- **Real News Grounding:** Fetches date-verified articles via The Guardian Open Platform (`from-date`/`to-date`) and verifies every answer and evidence quote against source text (`agents/grounding.py`).
+- **Deterministic 9×9 Grid Engine:** Uses backtracking with crossing-potential ordering, lossless `ref_counts` state restoration, reading-order numbering (`1A`, `1D`), white-cell & word-graph BFS connectivity, and accidental-entry prevention (`crossword/`).
+- **Strict Player Isolation:** The Player Agent never sees the answer key; it receives only an allowlisted `PlayerPuzzleView` (`#` and `_` only) and `PersonaNewsContext` (full text only for permitted topics; headlines otherwise).
+- **Self-Improvement Loop:** `LearningController` (`learning/controller.py`) updates `CreatorPolicy` (`word_familiarity`, `clue_directness`, `clue_specificity`) after each round based on whether personas solved `0–4` (`too_hard`), `5–6` (`on_target`), or `7–8` (`too_easy`).
+
+---
+
+## Quickstart
+
+### 1. Setup
 ```bash
-# Simulate 3 personas playing a GridSolution and assemble final Puzzle JSON
-.venv/bin/python -m agents.player_cli \
-  --grid-solution data/grid_solutions/2026-12-30/training-1.json \
-  --news-bundle data/news/2026-12-30.json \
-  --output data/final/training-1.json
+git clone https://github.com/Yash990-bit/crossword-engine.git
+cd crossword-engine
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
 
-# Run original assignment validator
-.venv/bin/python check_puzzle.py sample_puzzle.json
+### 2. Configure API Keys
+```bash
+export GUARDIAN_API_KEY="your_guardian_api_key"
+export GEMINI_API_KEY="your_gemini_api_key"
+```
 
-# Run full unit test suite (Steps 2–6)
+---
+
+## Running the System
+
+### Run Automated Test Suite (132 tests)
+```bash
 .venv/bin/python -m pytest -v
 ```
+
+### Run 5-Round Automatic Training
+```bash
+.venv/bin/python -m orchestration.train --config config/training.json
+```
+*(Supports `--resume` to continue from `data/training/run_state.json` without duplicating rounds.)*
+
+### Run 3-Puzzle Final Evaluation (Frozen Policy)
+```bash
+.venv/bin/python -m orchestration.final_evaluation --config config/final_evaluation.json
+```
+
+### Validate Final Puzzles
+```bash
+.venv/bin/python check_puzzle.py \
+  submission/puzzles/final-1.json \
+  submission/puzzles/final-2.json \
+  submission/puzzles/final-3.json
+```
+
+---
+
+## Submission Deliverables
+- **Final Puzzles:** `submission/puzzles/final-1.json`, `final-2.json`, `final-3.json` (all `PASS check_puzzle.py`)
+- **Improvement Log:** `submission/improvement_log.jsonl` & `submission/training_report.md`
+- **One-Page Writeup:** `submission/ONE_PAGE_WRITEUP.md`
+- **Manifest:** `submission/manifest.json`
