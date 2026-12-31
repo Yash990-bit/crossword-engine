@@ -8,8 +8,8 @@
 | REQ-04 | Valid Across/Down placements & crossing letters | `crossword/grid_engine.py`, `schemas/puzzle.py` | Grid consistency unit test + `check_puzzle.py` | P0 | Schema & Validator Verified |
 | REQ-05 | Standard crossword numbering & 1-based coords | `crossword/numbering.py`, `schemas/puzzle.py` | Numbering unit test + `check_puzzle.py` | P0 | Schema & Validator Verified |
 | REQ-06 | No duplicate answers; A–Z uppercase; length >= 3 | `news/processor.py`, `schemas/puzzle.py` | Schema & processor unit tests + `check_puzzle.py` | P0 | Schema & Validator Verified |
-| REQ-07 | Answers & clues grounded in that day's news | `news/processor.py`, `agents/creator.py` | Grounding check + factual audit | P0 | Planned |
-| REQ-08 | Verifiable source URL & `published_date == news_date` | `news/collector.py`, `evaluation/factual_checks.py` | HTTP/date verification test + `check_puzzle.py` | P0 | Planned |
+| REQ-07 | Answers & clues grounded in that day's news | `agents/creator.py`, `agents/grounding.py` | Grounding unit tests + candidate schema | P0 | Offline Grounding Verified |
+| REQ-08 | Verifiable source URL & `published_date == news_date` | `news/collector.py`, `news/date_verifier.py` | HTTP/date verification test + `check_puzzle.py` | P0 | News Collection Verified |
 | REQ-09 | Three fixed personas (`sports_fan`, `entertainment_fan`, `current_affairs_fan`) | `agents/player.py` | Persona config & integration tests + `check_puzzle.py` | P0 | Planned |
 | REQ-10 | Persona-specific article access (full vs. headlines only) | `orchestration/isolation.py`, `agents/player.py` | Information-isolation unit test | P0 | Planned |
 | REQ-11 | Player never receives answer key | `orchestration/isolation.py` | Payload inspection test | P0 | Planned |

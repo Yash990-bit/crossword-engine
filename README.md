@@ -4,8 +4,10 @@ Self-improving news crossword engine and fixed 3-persona player simulator.
 
 ## Current Implementation Status
 - **Step 1 (Completed):** Assignment audit, architecture, and implementation roadmap (`docs/`).
-- **Step 2 (Completed):** Python project configuration (`pyproject.toml`), Pydantic v2 schemas (`schemas/puzzle.py`, `schemas/policy.py`), validator wrapper (`evaluation/validator.py`), and 35 unit tests (`tests/`).
-- **Steps 3–8 (Not Yet Implemented):** News collection, deterministic 9×9 grid engine, player agent, creator agent, learning controller, 5-round training, and 3-puzzle final evaluation.
+- **Step 2 (Completed):** Python project configuration (`pyproject.toml`), Pydantic v2 schemas (`schemas/puzzle.py`, `schemas/policy.py`), validator wrapper (`evaluation/validator.py`), and 40 unit tests.
+- **Step 3 (Completed, offline):** Real news collection (`news/`), Guardian Open Platform provider, HTML/JSON-LD article extraction, exact publication-date verification, deterministic topic classification, deduplication, atomic JSON storage, and CLI (`news/cli.py`).
+- **Step 4 (Completed, offline):** AI Crossword Creator Agent (`agents/`), Gemini structured-output LLM provider, deterministic evidence grounding, prompt-injection delimiters, candidate ranking, atomic candidate storage (`data/candidates/`), and Creator CLI (`agents/creator_cli.py`).
+- **Steps 5–8 (Not Yet Implemented):** Deterministic 9×9 grid engine, player agent, learning controller, 5-round training, and 3-puzzle final evaluation.
 
 ## Setup
 ```bash
@@ -14,33 +16,22 @@ source .venv/bin/activate
 pip install -e ".[dev]"
 ```
 
-## Running the Validator & Tests
+### Environment Variables
+Copy `.env.example` to `.env` (never commit `.env`):
+- `GUARDIAN_API_KEY`: The Guardian Open Platform API key
+- `GEMINI_API_KEY`: Google Gemini API key
+
+## Running CLIs, Validator & Tests
 ```bash
+# Collect news for a specific date
+.venv/bin/python -m news.cli collect --date 2026-12-30
+
+# Generate grounded crossword candidates from a verified NewsDayBundle
+.venv/bin/python -m agents.creator_cli --date 2026-12-30
+
 # Run original assignment validator
-python check_puzzle.py sample_puzzle.json
+.venv/bin/python check_puzzle.py sample_puzzle.json
 
-# Run unit test suite
-python -m pytest -v
-```
-
-## Project Structure
-```text
-crossword-engine/
-├── schemas/
-│   ├── __init__.py
-│   ├── puzzle.py
-│   └── policy.py
-├── evaluation/
-│   ├── __init__.py
-│   └── validator.py
-├── tests/
-│   ├── __init__.py
-│   ├── test_puzzle_schema.py
-│   ├── test_policy_schema.py
-│   └── test_validator.py
-├── docs/
-├── check_puzzle.py
-├── sample_puzzle.json
-├── pyproject.toml
-└── README.md
+# Run full unit test suite (Steps 2–4)
+.venv/bin/python -m pytest -v
 ```
