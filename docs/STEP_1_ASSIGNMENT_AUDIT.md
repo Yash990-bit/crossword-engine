@@ -8,9 +8,9 @@
 ### Reference File Status
 | Expected File | Status | Impact & Handling |
 |---|---|---|
-| `dubdub AI intern assignment - crossword engine.pdf` | **Missing** | Cannot inspect PDF screenshots, tables, or embedded examples directly. Using the explicit requirements in the Step 1 prompt as the authoritative baseline. |
-| `check_puzzle.py` | **Missing** | Cannot inspect exact validator implementation or run it against `sample_puzzle.json`. Our design will implement a compatible internal validator covering all documented rules, and remain ready to integrate `check_puzzle.py` as soon as it is provided. |
-| `sample_puzzle.json` | **Missing** | Cannot inspect exact JSON field types/formatting from the sample. Schema design is derived from the documented field list in the prompt. |
+| `dubdub AI intern assignment - crossword engine.pdf` | **Inspected** | All 4 pages (screenshots + OCR) reviewed. Confirmed submission deliverables (code repo, 3 final puzzles, improvement log, 1-page writeup). |
+| `check_puzzle.py` | **Inspected** | Full validator source reviewed (`SIZE=9`, `WORDS=8`, `TOPICS`, `LIMIT`, grid/run extraction, BFS connectivity, clue leakage, miss-streak/give-up checks). |
+| `sample_puzzle.json` | **Inspected** | Complete 8-word puzzle and 3-persona `plays` structure reviewed (`#` for black cells, `1D`..`8A` IDs, `example.com` fictional URLs). |
 
 ---
 
