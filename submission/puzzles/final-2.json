@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###SOUCEK",
+    "#######I#",
+    "THERANOS#",
+    "###U###E#",
+    "THYLACINE",
+    "###L#R#K#",
+    "MYKI#O#O#",
+    "#####S#T#",
+    "GRAVES###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "SOUCEK",
+      "clue": "Tomas who scored a goal for West Ham",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EISENKOT",
+      "clue": "Gadi, Israel's new prime minister",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "THERANOS",
+      "clue": "Disgraced blood-testing startup founded by Elizabeth Holmes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "RULLI",
+      "clue": "Gerónimo, goalkeeper who made a decisive contribution for Manchester City",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "THYLACINE",
+      "clue": "Preserved extinct marsupial specimen in Australian museum",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "CROSS",
+      "clue": "Rob who defeated Beau Greaves at World Darts Championship",
+      "topic": "sports",
+      "source": {
+        "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MYKI",
+      "clue": "Victorian public transport pass system",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GRAVES",
+      "clue": "Kailum, Australian writer accused of using generative AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RULLI"
+        },
+        {
+          "word": "1A",
+          "guess": "SOUCEK"
+        },
+        {
+          "word": "6D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "7A",
+          "guess": "MYKI"
+        },
+        {
+          "word": "8A",
+          "guess": "SINGER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MYKI"
+        },
+        {
+          "word": "1A",
+          "guess": "TOMASSO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MYKI"
+        },
+        {
+          "word": "1A",
+          "guess": "SOUCEK"
+        },
+        {
+          "word": "3A",
+          "guess": "THERANOS"
+        },
+        {
+          "word": "8A",
+          "guess": "GRAVES"
+        },
+        {
+          "word": "5A",
+          "guess": "THYLACINE"
+        },
+        {
+          "word": "2D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "PETRO"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

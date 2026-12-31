@@ -1,0 +1,220 @@
+{
+  "puzzle_id": "training-4",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#T#######",
+    "BARRY####",
+    "#H###I##B",
+    "#N#C#R##U",
+    "SORATA##S",
+    "#O#R#O##A",
+    "#N#MULLIN",
+    "###E#A###",
+    "HOULT####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TAHNOON",
+      "clue": "UAE national security adviser Sheikh ___ bin Zayed al-Nahyan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BARRY",
+      "clue": "Irish darts player Keane",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "IRAOLA",
+      "clue": "Andoni who manages or discusses player updates",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BUSAN",
+      "clue": "South Korean city of a 2025 trade agreement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US and China agree to extend trade truce for another six months",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "CARMEL",
+      "clue": "California town where Clint Eastwood was once mayor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SORATA",
+      "clue": "Bolivian municipality where miners were trapped by floods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "MULLIN",
+      "clue": "Markwayne, secretary of homeland security",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HOULT",
+      "clue": "Former West Brom goalkeeper Russell",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "2A",
+          "guess": "KEANE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "2A",
+          "guess": "KEANE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TAHNOON"
+        },
+        {
+          "word": "2A",
+          "guess": "KEANE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MULLIN"
+        },
+        {
+          "word": "6A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

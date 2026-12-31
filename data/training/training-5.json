@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "training-5",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##CLAUDE#",
+    "##H#####K",
+    "J#A#DUBAI",
+    "A#T#####M",
+    "M#BUFFALO",
+    "A#O###S#N",
+    "I#T###T#O",
+    "CISCO#O##",
+    "A#####N##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CLAUDE",
+      "clue": "AI model mentioned alongside GPT and Gemini",
+      "topic": "other",
+      "source": {
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CHATBOTS",
+      "clue": "AI programs that vulnerable people are turning to",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KIMONO",
+      "clue": "Bathrobe style loved by Gail Simmons",
+      "topic": "other",
+      "source": {
+        "title": "‘I have never loved or used anything more in my kitchen’: Gail Simmons takes us shopping",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/24/shop-with-me-gail-simmons",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JAMAICA",
+      "clue": "Home nation of football player Bunny Shaw",
+      "topic": "sports",
+      "source": {
+        "title": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DUBAI",
+      "clue": "City where Jake Paul was knocked out",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BUFFALO",
+      "clue": "New York city facing heavy lake-effect snow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "ASTON",
+      "clue": "First half of a Premier League club from Birmingham",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CISCO",
+      "clue": "Tech firm leading the Wall Street rally alongside IBM",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
+        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "1A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "IBM"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "7A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "BUFFALO"
+        },
+        {
+          "word": "3D",
+          "guess": "JAMAICA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CISCO"
+        },
+        {
+          "word": "1A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "4A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "BUFFALO"
+        },
+        {
+          "word": "6D",
+          "guess": "ASTON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

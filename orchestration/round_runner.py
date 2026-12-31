@@ -42,20 +42,26 @@ def execute_puzzle_pipeline(
     production_mode: bool = True,
 ) -> Puzzle:
     collector = NewsCollector(provider=news_provider)
-    bundle, _ = collector.collect(news_date)
+    bundle, _ = collector.collect(news_date, limit=25)
     if not bundle.articles:
         raise RuntimeError(f"No accepted news articles for {news_date.isoformat()}")
 
-    creator = CreatorAgent(llm=creator_llm, config=LLMConfig(min_viable_candidates=8))
-    gen_res = creator.generate_candidates(bundle, policy)
-    if gen_res.status != "success" or gen_res.pool is None:
-        raise RuntimeError(f"Creator failed for {news_date.isoformat()}: {gen_res.warnings}")
-
-    grid_res = GridEngine(GridEngineConfig(max_search_nodes=max_grid_search_nodes)).build(
-        gen_res.pool, puzzle_id=puzzle_id
-    )
-    if not grid_res.success or grid_res.solution is None:
-        raise RuntimeError(f"GridEngine failed for {puzzle_id}: {grid_res.diagnostics}")
+    creator = CreatorAgent(llm=creator_llm, config=LLMConfig(min_viable_candidates=8, candidate_limit=30, max_article_chars=1500))
+    grid_res = None
+    last_grid_err = ""
+    for _ in range(2):
+        gen_res = creator.generate_candidates(bundle, policy)
+        if gen_res.status != "success" or gen_res.pool is None:
+            last_grid_err = f"Creator failed for {news_date.isoformat()}: {gen_res.warnings}"
+            continue
+        grid_res = GridEngine(GridEngineConfig(max_search_nodes=max_grid_search_nodes, max_solutions=1)).build(
+            gen_res.pool, puzzle_id=puzzle_id
+        )
+        if grid_res.success and grid_res.solution is not None:
+            break
+        last_grid_err = f"GridEngine failed for {puzzle_id}: {grid_res.diagnostics}"
+    if grid_res is None or not grid_res.success or grid_res.solution is None:
+        raise RuntimeError(last_grid_err)
 
     plays = run_all_personas(grid_res.solution, bundle, player_llm)
     puzzle = assemble_puzzle(grid_res.solution, plays)

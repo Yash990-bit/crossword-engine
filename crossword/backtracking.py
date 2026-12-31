@@ -44,10 +44,10 @@ def solve_crossword(
     def _generate_seed_placements(cand: CrosswordCandidate) -> list[PlacedWord]:
         L = len(cand.answer)
         placements: list[PlacedWord] = []
-        # Prefer central rows/cols first for better crossing room, then outward
         center_rows = sorted(range(GRID_SIZE), key=lambda r: abs(r - 4))
         center_cols = sorted(range(GRID_SIZE), key=lambda c: abs(c - 4))
         for direction in ("across", "down"):
+            dir_count = 0
             for r in center_rows:
                 for c in center_cols:
                     if direction == "across" and c + L > GRID_SIZE:
@@ -63,6 +63,11 @@ def solve_crossword(
                             col=c,
                         )
                     )
+                    dir_count += 1
+                    if dir_count >= 3:
+                        break
+                if dir_count >= 3:
+                    break
         return placements
 
     def _generate_crossing_placements(cand: CrosswordCandidate) -> list[PlacedWord]:

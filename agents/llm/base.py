@@ -27,7 +27,7 @@ class LLMConfig:
     provider: str = "gemini"
     model: str = "gemini-2.5-flash"
     api_key_env_var: str = "GEMINI_API_KEY"
-    timeout_seconds: float = 30.0
+    timeout_seconds: float = 90.0
     max_retries: int = 2
     max_article_chars: int = 4000
     candidate_limit: int = 24

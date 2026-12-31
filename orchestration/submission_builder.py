@@ -25,7 +25,8 @@ def build_submission_package(
         val = validate_puzzle_file(src)
         if not val.is_valid:
             raise ValueError(f"Final puzzle {src} failed validation: {val.errors}")
-        shutil.copy2(src, sub_puzzles / fname)
+        if src.resolve() != (sub_puzzles / fname).resolve():
+            shutil.copy2(src, sub_puzzles / fname)
 
     logger = ImprovementLogger(log_path)
     entries = logger.load_entries()

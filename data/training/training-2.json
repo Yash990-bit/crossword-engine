@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "training-2",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#BURNHAM#",
+    "######L##",
+    "#SYDNEY#B",
+    "#P####S#O",
+    "WATKINS#E",
+    "#C####O#B",
+    "#E#JOANNE",
+    "#X######R",
+    "###GROMIT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BURNHAM",
+      "clue": "Prime minister or political figure committed to driving national effort",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Catching chemical rapists requires paradigm shift in policing, official says",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ALYSSON",
+      "clue": "Brazilian footballer who scored a double for Aston Villa",
+      "topic": "sports",
+      "source": {
+        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SYDNEY",
+      "clue": "Australian city where mother was charged with murder",
+      "topic": "other",
+      "source": {
+        "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SPACEX",
+      "clue": "Rocket and satellite giant that donated shares",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BOEBERT",
+      "clue": "US congresswoman who resigned early",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "WATKINS",
+      "clue": "Striker who ruled out a Premier League return to join Al-Hilal",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "JOANNE",
+      "clue": "Brave woman hailed as hero after former husband jailed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+        "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "GROMIT",
+      "clue": "Aardman animated dog character celebrating 50 years",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "2D",
+          "guess": "ALYSSON"
+        },
+        {
+          "word": "7A",
+          "guess": "GROMIT"
+        },
+        {
+          "word": "3A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "1A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GROMIT"
+        },
+        {
+          "word": "6A",
+          "guess": "JOANNE"
+        },
+        {
+          "word": "5A",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "1A",
+          "guess": "STARMER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BOEBERT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GROMIT"
+        },
+        {
+          "word": "3A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "1A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "ALYSSON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BOEBERT"
+        },
+        {
+          "word": "6A",
+          "guess": "JOANNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

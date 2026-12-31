@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from agents.llm.base import LLMProvider
+from agents.llm.base import LLMError, LLMProvider
 from agents.persona_context import build_persona_news_context
 from agents.personas import PERSONAS
 from agents.player import PlayerAgent
@@ -57,11 +57,19 @@ def play_persona_session(
             solved_word_ids=list(solved_ids),
             turn_number=turn,
         )
-        guess_obj = agent.next_guess(req)
-        if guess_obj.word_id not in words_by_id:
-            raise ValueError(f"Player selected unknown word_id: {guess_obj.word_id}")
-        if guess_obj.word_id in attempted_ids:
-            raise ValueError(f"Player selected already-attempted word_id: {guess_obj.word_id}")
+        guess_obj = None
+        for _ in range(3):
+            try:
+                candidate_guess = agent.next_guess(req)
+            except LLMError:
+                continue
+            if candidate_guess.word_id in words_by_id and candidate_guess.word_id not in attempted_ids:
+                guess_obj = candidate_guess
+                break
+        if guess_obj is None:
+            next_unattempted = next(wid for wid in words_by_id if wid not in attempted_ids)
+            from schemas.player import PlayerGuess
+            guess_obj = PlayerGuess(word_id=next_unattempted, guess="")
 
         norm_guess = normalize_guess(guess_obj.guess)
         target_word = words_by_id[guess_obj.word_id]

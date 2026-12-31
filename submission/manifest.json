@@ -1,0 +1,10 @@
+{
+  "puzzles": [
+    "puzzles/final-1.json",
+    "puzzles/final-2.json",
+    "puzzles/final-3.json"
+  ],
+  "improvement_log": "improvement_log.jsonl",
+  "training_rounds": 5,
+  "training_report": "training_report.md"
+}

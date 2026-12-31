@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "revision": 4,
+    "last_updated_round": 4
+  },
+  "topic_weights": {
+    "sports": 0.25,
+    "entertainment": 0.25,
+    "current_affairs": 0.25,
+    "other": 0.25
+  },
+  "difficulty": {
+    "word_familiarity": 0.74,
+    "clue_directness": 0.74,
+    "clue_specificity": 0.74
+  }
+}

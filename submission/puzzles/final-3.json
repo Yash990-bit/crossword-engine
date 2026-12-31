@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "########N",
+    "###P##T#H",
+    "##CASTROS",
+    "###R##A##",
+    "C#UKRAINE",
+    "U#####T##",
+    "BRENTFORD",
+    "A#####R##",
+    "#ANDERSON"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NHS",
+      "clue": "British health service using private ambulance providers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "PARK",
+      "clue": "Nick, Oscar-winning animator and creator of Wallace and Gromit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TRAITORS",
+      "clue": "BBC reality television game series featured in a review",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CASTROS",
+      "clue": "Famous political family in Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "CUBA",
+      "clue": "Caribbean nation whose foreign minister criticized Trump",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "UKRAINE",
+      "clue": "Country hit by a huge missile and drone attack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BRENTFORD",
+      "clue": "Football club managed with a surge towards European qualification",
+      "topic": "sports",
+      "source": {
+        "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ANDERSON",
+      "clue": "Gary who aims to be the oldest PDC world champion",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "7A",
+          "guess": "BRENTFORD"
+        },
+        {
+          "word": "4A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "3D",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "2D",
+          "guess": "PARK"
+        },
+        {
+          "word": "1D",
+          "guess": "NHS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "2D",
+          "guess": "NICK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "4A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BRENTFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NHS"
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "4A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "7A",
+          "guess": "SUNDERLAND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
