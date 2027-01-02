@@ -2,38 +2,24 @@
   "puzzle_id": "training-3",
   "news_date": "2026-12-25",
   "grid": [
-    "#W#B##O##",
-    "#H#A##P##",
-    "WALLACE#M",
-    "#M#D##N#I",
-    "##FINLAND",
-    "###N##I#W",
-    "OREGON##I",
-    "########F",
-    "CEASEFIRE"
+    "THERMOS##",
+    "######I##",
+    "#WHAM#B#S",
+    "E###I#E#E",
+    "THUNDER#A",
+    "H###W#I#N",
+    "I###I#A#C",
+    "C#DEFENCE",
+    "S###E####"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "WHAM",
-      "clue": "Pop duo that secured the UK Christmas number one spot with a festive classic",
-      "topic": "entertainment",
-      "source": {
-        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "BALDING",
-      "clue": "Broadcaster taking over as the new host of 'Desert Island Discs'",
+      "col": 1,
+      "answer": "THERMOS",
+      "clue": "Mug of tea container chosen by Clare Balding as a castaway",
       "topic": "entertainment",
       "source": {
         "title": "Clare Balding will give a new lease of life to Desert Island Discs | Letters",
@@ -42,40 +28,40 @@
       }
     },
     {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
       "row": 1,
       "col": 7,
-      "answer": "OPENAI",
-      "clue": "Artificial intelligence organization whose test model experienced unexpected goal drift",
+      "answer": "SIBERIAN",
+      "clue": "Adjective for the remote Russian town facing increased wildlife threats",
       "topic": "current_affairs",
       "source": {
-        "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-        "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+        "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 1,
-      "answer": "WALLACE",
-      "clue": "Author of the famously thick novel 'Infinite Jest'",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "WHAM",
+      "clue": "Pop duo behind the festive classic Last Christmas",
+      "topic": "entertainment",
       "source": {
-        "title": "Give Infinite Jest a go at your book club | Letter",
-        "url": "https://www.theguardian.com/books/2026/dec/25/give-infinite-jest-a-go-at-your-book-club",
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "5D",
+      "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 9,
+      "col": 5,
       "answer": "MIDWIFE",
-      "clue": "Popular BBC festive TV series returning with a prequel special",
+      "clue": "Popular BBC festive TV series following nuns and nurses in Poplar",
       "topic": "entertainment",
       "source": {
         "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
@@ -84,44 +70,58 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "FINLAND",
-      "clue": "Nordic nation whose airspace was recently violated by a missile",
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SEANCE",
+      "clue": "Gathering attended in A Haunting in Venice",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "ETHICS",
+      "clue": "Systems of human-made rules embedded in cultures",
       "topic": "current_affairs",
       "source": {
-        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "title": "Feelings of empathy may be vital, but they are not necessarily rational | Letters",
+        "url": "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
+      "row": 5,
       "col": 1,
-      "answer": "OREGON",
-      "clue": "US state where a fatal police shooting of a traveling woman took place",
-      "topic": "current_affairs",
+      "answer": "THUNDER",
+      "clue": "Fast-moving storms faced by offshore sailors",
+      "topic": "sports",
       "source": {
-        "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-        "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "CEASEFIRE",
-      "clue": "Temporary truce between warring nations that recently ended with accusations of breaches",
-      "topic": "current_affairs",
+      "row": 8,
+      "col": 3,
+      "answer": "DEFENCE",
+      "clue": "Area where Szoboszlai was shifted by Arne Slot",
+      "topic": "sports",
       "source": {
-        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
         "published_date": "2026-12-25"
       }
     }
@@ -131,74 +131,58 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WHAM"
-        },
-        {
-          "word": "4A",
-          "guess": "WALLACE"
-        },
-        {
-          "word": "3D",
-          "guess": "OPENAI"
+          "word": "8A",
+          "guess": "DEFENCE"
         },
         {
           "word": "7A",
-          "guess": "OREGON"
+          "guess": "SQUALLS"
         },
         {
-          "word": "2D",
-          "guess": "BALDING"
+          "word": "1A",
+          "guess": "TEAPOT"
         },
         {
-          "word": "8A",
-          "guess": "CEASEFIRE"
-        },
-        {
-          "word": "6A",
-          "guess": "FINLAND"
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "7A",
+          "guess": "TEMPEST"
         }
       ],
-      "gave_up": false,
-      "words_solved": 7
+      "gave_up": true,
+      "words_solved": 1
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "WALLACE"
-        },
-        {
-          "word": "6A",
-          "guess": "FINLAND"
-        },
-        {
-          "word": "7A",
-          "guess": "OREGON"
-        },
-        {
-          "word": "8A",
-          "guess": "CEASEFIRE"
-        },
-        {
-          "word": "1D",
+          "word": "3A",
           "guess": "WHAM"
         },
         {
+          "word": "1A",
+          "guess": "THERMOS"
+        },
+        {
+          "word": "8A",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "4D",
+          "guess": "MIDWIFE"
+        },
+        {
           "word": "2D",
-          "guess": ""
+          "guess": "SIBERIAN"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "7A",
+          "guess": "SQUALLER"
         },
         {
-          "word": "5D",
+          "word": "7A",
+          "guess": "SQUALLY"
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -209,40 +193,36 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
+          "word": "3A",
           "guess": "WHAM"
         },
         {
-          "word": "4A",
-          "guess": "WALLACE"
+          "word": "1A",
+          "guess": "TEAPOT"
         },
         {
-          "word": "6A",
-          "guess": "FINLAND"
-        },
-        {
-          "word": "7A",
-          "guess": "OREGON"
+          "word": "1A",
+          "guess": "MUG"
         },
         {
           "word": "8A",
-          "guess": "CEASEFIRE"
+          "guess": "MIDFIELD"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTRAL"
+        },
+        {
+          "word": "7A",
+          "guess": "SQUALLS"
         },
         {
           "word": "2D",
-          "guess": "BALDING"
-        },
-        {
-          "word": "3D",
-          "guess": "ANTHROPIC"
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "guess": "NORILSK"
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 1
     }
   ]
 }

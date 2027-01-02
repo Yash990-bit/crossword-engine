@@ -17,6 +17,7 @@ class PlayerTurnRequest(BaseModel):
     consecutive_misses: int = Field(ge=0)
     solved_word_ids: list[str]
     turn_number: int = Field(ge=1)
+    wrong_guesses_by_word: dict[str, list[str]] = Field(default_factory=dict)
 
 
 class PlayerGuess(BaseModel):

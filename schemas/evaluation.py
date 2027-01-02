@@ -82,6 +82,7 @@ class LearningFeedback(BaseModel):
     evidence_strength: Literal["strong", "moderate", "weak"] = "moderate"
     update_justified: bool
     no_update_reason: str | None = None
+    lessons_learned: list[str] = Field(default_factory=list)
 
 
 class ImprovementLogEntry(BaseModel):
@@ -100,3 +101,4 @@ class ImprovementLogEntry(BaseModel):
     changed_fields: list[PolicyAdjustment] = Field(default_factory=list)
     update_applied: bool
     reason: str
+    lessons_learned: list[str] = Field(default_factory=list)

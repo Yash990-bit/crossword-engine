@@ -57,7 +57,7 @@ export GEMINI_API_KEY="your_gemini_api_key"
 
 ## Running the System
 
-### Run Automated Test Suite (132 tests)
+### Run Automated Test Suite (138 tests)
 ```bash
 .venv/bin/python -m pytest -v
 ```
@@ -84,7 +84,11 @@ export GEMINI_API_KEY="your_gemini_api_key"
 ---
 
 ## Submission Deliverables
-- **Final Puzzles:** `submission/puzzles/final-1.json`, `final-2.json`, `final-3.json` (all `PASS check_puzzle.py`)
+- **Final Puzzles:** `submission/puzzles/final-1.json`, `final-2.json`, `final-3.json` (all `PASS check_puzzle.py`, real Guardian URLs for `2026-12-30`, `2026-12-31`, `2027-01-01`)
 - **Improvement Log:** `submission/improvement_log.jsonl` & `submission/training_report.md`
 - **One-Page Writeup:** `submission/ONE_PAGE_WRITEUP.md`
 - **Manifest:** `submission/manifest.json`
+
+## Credits
+- `check_puzzle.py` and `sample_puzzle.json` are the original starter/validator files provided by **dubdub** as part of the AI Engineer Intern assignment (kept unmodified).
+- Live news articles fetched via [The Guardian Open Platform](https://open-platform.theguardian.com/).

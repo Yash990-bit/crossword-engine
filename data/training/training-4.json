@@ -2,38 +2,94 @@
   "puzzle_id": "training-4",
   "news_date": "2026-12-26",
   "grid": [
-    "###L#CITY",
-    "#D#I##C##",
-    "#O#V##E#E",
-    "#K#E##H#G",
-    "GUARDIOLA",
-    "O##P##U#N",
-    "O#MOYES##",
-    "C##O##E##",
-    "H##L#####"
+    "#CHASE###",
+    "##E######",
+    "BRINE##C#",
+    "##S##C#O#",
+    "#STADIUM#",
+    "#####N#E#",
+    "#STAGE#D#",
+    "#####M#Y#",
+    "SPECIAL##"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 4,
-      "answer": "LIVERPOOL",
-      "clue": "Merseyside club visiting Hull City",
+      "col": 2,
+      "answer": "CHASE",
+      "clue": "A type of horse race featuring jumping obstacles",
       "topic": "sports",
       "source": {
-        "title": "Hull City 1-1 Liverpool: Premier League – as it happened",
-        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+        "title": "Lulamba wins King George VI Chase at Kempton: Boxing Day horse racing – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/26/king-george-vi-chase-kempton-boxing-day-horse-racing-live",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
+      "id": "2D",
+      "direction": "down",
       "row": 1,
+      "col": 3,
+      "answer": "HEIST",
+      "clue": "A major and daring theft of valuable goods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BRINE",
+      "clue": "Salty liquid used for preserving or flavoring pickles",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "COMEDY",
+      "clue": "A lighthearted film or show designed to make audiences laugh",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
       "col": 6,
-      "answer": "CITY",
-      "clue": "Manchester football club in Premier League action",
+      "answer": "CINEMA",
+      "clue": "A theater where films are screened for public viewing",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "STADIUM",
+      "clue": "Large sports arena where fans gather for matches",
       "topic": "sports",
       "source": {
         "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
@@ -42,86 +98,30 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "ICEHOUSE",
-      "clue": "Band featuring Iva Davies",
-      "topic": "entertainment",
-      "source": {
-        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
-        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 2,
-      "answer": "DOKU",
-      "clue": "Manchester City match winner",
-      "topic": "sports",
-      "source": {
-        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "EGAN",
-      "clue": "John who earned Hull a point against Liverpool",
-      "topic": "sports",
-      "source": {
-        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "GUARDIOLA",
-      "clue": "Manchester City manager associated with perpetual revolution",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-        "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 1,
-      "answer": "GOOCH",
-      "clue": "Colloquial term for the week between Christmas and New Year",
-      "topic": "entertainment",
-      "source": {
-        "title": "Saved for Sunday: The glory of gooch week",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-glory-of-gooch-week",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 3,
-      "answer": "MOYES",
-      "clue": "Manager facing pressure from Everton fans",
-      "topic": "sports",
+      "col": 2,
+      "answer": "STAGE",
+      "clue": "The raised platform where theatrical performances take place",
+      "topic": "entertainment",
       "source": {
-        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "title": "The 21 best theatre, musicals, dance and opera shows in Australia in 2026",
+        "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/27/the-21-best-theatre-musicals-dance-and-opera-shows-in-australia-in-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SPECIAL",
+      "clue": "A one-off television broadcast for a festive occasion",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
         "published_date": "2026-12-26"
       }
     }
@@ -131,106 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "MOYES"
+          "word": "1A",
+          "guess": "STEEPLE"
         },
         {
-          "word": "1D",
-          "guess": "LIVERPOOL"
+          "word": "3A",
+          "guess": "BRINE"
+        },
+        {
+          "word": "1A",
+          "guess": "HURDL"
+        },
+        {
+          "word": "1A",
+          "guess": "CHASE"
         },
         {
           "word": "6A",
-          "guess": "MARESCA"
+          "guess": "STADIUM"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "2D",
+          "guess": "HAIST"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "2D",
+          "guess": "HEIST"
+        },
+        {
+          "word": "7A",
+          "guess": "STAGE"
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": ""
+          "word": "1A",
+          "guess": "STEEPLE"
         },
         {
-          "word": "2A",
-          "guess": "CITY"
+          "word": "2D",
+          "guess": "HEIST"
         },
         {
-          "word": "7A",
-          "guess": "MOYES"
+          "word": "3A",
+          "guess": "BRINE"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "1A",
+          "guess": "HURDLE"
         },
         {
-          "word": "6A",
-          "guess": "GUARDIOLA"
+          "word": "1A",
+          "guess": "CHASE"
         },
         {
           "word": "4D",
-          "guess": "RORI"
+          "guess": "COMEDY"
         },
         {
           "word": "5D",
-          "guess": "EGAN"
+          "guess": "CINEMA"
         },
         {
-          "word": "6D",
-          "guess": "TIWXT"
+          "word": "6A",
+          "guess": "STADIUM"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "STEEPLE"
+        },
+        {
+          "word": "1A",
+          "guess": "HURDLE"
+        },
+        {
+          "word": "1A",
+          "guess": "CHASE"
+        },
+        {
+          "word": "2D",
+          "guess": "HEIST"
+        },
+        {
+          "word": "3A",
+          "guess": "BRINE"
+        },
+        {
+          "word": "8A",
+          "guess": "SPECIAL"
+        },
+        {
           "word": "7A",
-          "guess": "MOYES"
-        },
-        {
-          "word": "2A",
-          "guess": "CITY"
-        },
-        {
-          "word": "6A",
-          "guess": "GUARDIOLA"
-        },
-        {
-          "word": "1D",
-          "guess": "EVERTONIAN"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "guess": "STAGE"
         },
         {
           "word": "4D",
-          "guess": "DOKU"
-        },
-        {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "guess": "COMEDY"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     }
   ]
 }

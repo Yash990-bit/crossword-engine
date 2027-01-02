@@ -43,7 +43,10 @@ class GeminiLLMProvider(LLMProvider):
         )
 
         last_err: Exception | None = None
-        for attempt in range(self.config.max_retries + 1):
+        rate_limit_attempts = 0
+        max_rate_limit_retries = 5
+        attempt = 0
+        while True:
             try:
                 with self._opener(req, timeout=self.config.timeout_seconds) as resp:
                     payload = json.loads(resp.read().decode("utf-8"))
@@ -58,21 +61,23 @@ class GeminiLLMProvider(LLMProvider):
                 if exc.code in (401, 403):
                     raise LLMAuthError(f"Gemini API auth failed: HTTP {exc.code}") from exc
                 if exc.code == 429:
-                    if attempt >= self.config.max_retries:
+                    if rate_limit_attempts >= max_rate_limit_retries:
                         raise LLMRateLimitError("Gemini API rate limit exceeded (HTTP 429)") from exc
-                    time.sleep(1.5 * (2**attempt))
+                    wait_s = min(45.0, 5.0 * (2**rate_limit_attempts))
+                    rate_limit_attempts += 1
+                    time.sleep(wait_s)
                     last_err = exc
                     continue
                 if exc.code >= 500 and attempt < self.config.max_retries:
-                    time.sleep(1.0 * (2**attempt))
+                    attempt += 1
+                    time.sleep(1.5 * (2**attempt))
                     last_err = exc
                     continue
                 raise LLMError(f"Gemini API HTTP error: {exc.code}") from exc
             except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, UnicodeDecodeError) as exc:
                 last_err = exc
                 if attempt < self.config.max_retries:
-                    time.sleep(1.0 * (2**attempt))
+                    attempt += 1
+                    time.sleep(1.5 * (2**attempt))
                     continue
                 raise LLMError(f"Gemini API request failed: {exc}") from exc
-
-        raise LLMError(f"Gemini API failed after retries: {last_err}")

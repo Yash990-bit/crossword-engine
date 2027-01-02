@@ -2,52 +2,52 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-30",
   "grid": [
-    "THIAGO###",
-    "###R###T#",
-    "CEASEFIRE",
-    "A##E#A#A#",
-    "S##NORRIS",
-    "T##A#A#T#",
-    "R##L#G#O#",
-    "O####E#R#",
-    "STUDY##S#"
+    "#####C###",
+    "##RECORD#",
+    "#####W###",
+    "#G#RISKS#",
+    "#E#O###A#",
+    "#N#U###F#",
+    "MIRTH##E#",
+    "#U#####T#",
+    "#S###JOY#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "THIAGO",
-      "clue": "Brentford forward Igor",
-      "topic": "sports",
+      "col": 6,
+      "answer": "COWS",
+      "clue": "Large domesticated animals often used metaphorically for exploitation.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-        "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "ARSENAL",
-      "clue": "North London football club",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "RECORD",
+      "clue": "The best performance or achievement in a specific category.",
       "topic": "sports",
       "source": {
-        "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-        "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "TRAITORS",
-      "clue": "Popular television deception game show",
+      "row": 4,
+      "col": 2,
+      "answer": "GENIUS",
+      "clue": "Exceptional intellectual or creative power.",
       "topic": "entertainment",
       "source": {
         "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
@@ -58,56 +58,56 @@
     {
       "id": "4A",
       "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "CEASEFIRE",
-      "clue": "Temporary halt to military conflict",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 4,
+      "answer": "RISKS",
+      "clue": "Situations involving exposure to danger or the possibility of loss.",
+      "topic": "entertainment",
       "source": {
-        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "CASTROS",
-      "clue": "Prominent political family in Cuba",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 4,
+      "answer": "ROUT",
+      "clue": "A decisive defeat or a disorderly retreat of a losing side.",
+      "topic": "sports",
       "source": {
-        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "FARAGE",
-      "clue": "British political leader Nigel",
+      "row": 4,
+      "col": 8,
+      "answer": "SAFETY",
+      "clue": "The condition of being protected from harm or danger.",
       "topic": "current_affairs",
       "source": {
-        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "NORRIS",
-      "clue": "Formula One driver Lando",
-      "topic": "current_affairs",
+      "row": 7,
+      "col": 1,
+      "answer": "MIRTH",
+      "clue": "Amusement, especially as expressed in laughter.",
+      "topic": "entertainment",
       "source": {
-        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
         "published_date": "2026-12-30"
       }
     },
@@ -115,13 +115,13 @@
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "STUDY",
-      "clue": "Research investigation into medical success rates",
-      "topic": "entertainment",
+      "col": 6,
+      "answer": "JOY",
+      "clue": "A feeling of great pleasure or happiness often associated with a sport.",
+      "topic": "sports",
       "source": {
-        "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-        "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
         "published_date": "2026-12-30"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "THIAGO"
+          "word": "2A",
+          "guess": "RECORD"
+        },
+        {
+          "word": "1D",
+          "guess": "COWS"
         },
         {
           "word": "7A",
-          "guess": "AUDIT"
-        },
-        {
-          "word": "6A",
-          "guess": "LANDO"
+          "guess": "JOY"
         },
         {
           "word": "4A",
-          "guess": "CEASEFIRE"
-        },
-        {
-          "word": "2D",
-          "guess": "ARSENAL"
+          "guess": "RISKS"
         },
         {
           "word": "3D",
-          "guess": "TRAITORS"
+          "guess": "TALENT"
+        },
+        {
+          "word": "3D",
+          "guess": "GENIUS"
         },
         {
           "word": "4D",
-          "guess": "CASTROS"
+          "guess": "ROUT"
         },
         {
-          "word": "5D",
-          "guess": "FARAGE"
+          "word": "6A",
+          "guess": "MIRTH"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "NORRIS"
+          "word": "1D",
+          "guess": "COWS"
         },
         {
-          "word": "1A",
-          "guess": "THIAGO"
-        },
-        {
-          "word": "7A",
-          "guess": "AUDIT"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "TRAITORS"
+          "word": "2A",
+          "guess": "RECORD"
         },
         {
           "word": "4A",
-          "guess": "CEASEFIRE"
+          "guess": "RISKS"
+        },
+        {
+          "word": "3D",
+          "guess": "TALENT"
+        },
+        {
+          "word": "3D",
+          "guess": "GENIUS"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "ROUT"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRTH"
         },
         {
           "word": "5D",
-          "guess": "FARAGE"
+          "guess": "SAFETY"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "THIAGO"
+          "word": "6A",
+          "guess": "MIRTH"
         },
         {
           "word": "4A",
-          "guess": "CEASEFIRE"
+          "guess": "RISKS"
         },
         {
-          "word": "6A",
-          "guess": "LANDO"
+          "word": "2A",
+          "guess": "RECORD"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "1D",
+          "guess": "COWS"
         },
         {
           "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "guess": "GENIUS"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "JOY"
+        },
+        {
+          "word": "4D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "5D",
+          "guess": "SAFETY"
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 8
     }
   ]
 }

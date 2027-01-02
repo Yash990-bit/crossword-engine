@@ -12,6 +12,7 @@ from evaluation.evaluator import evaluate_puzzle
 from evaluation.validator import validate_puzzle_file
 from learning.controller import LearningController
 from learning.improvement_log import ImprovementLogger
+from learning.lesson_extractor import extract_lessons
 from learning.policy_store import PolicyStore
 from news.collector import NewsCollector
 from news.providers.base import NewsProvider
@@ -42,28 +43,54 @@ def execute_puzzle_pipeline(
     production_mode: bool = True,
 ) -> Puzzle:
     collector = NewsCollector(provider=news_provider)
-    bundle, _ = collector.collect(news_date, limit=25)
+    bundle, _ = collector.collect(news_date, limit=39)
     if not bundle.articles:
         raise RuntimeError(f"No accepted news articles for {news_date.isoformat()}")
+    print(
+        f"[{puzzle_id}] Collected {len(bundle.articles)} articles for {news_date.isoformat()} "
+        f"(topics={bundle.topic_counts})",
+        flush=True,
+    )
 
-    creator = CreatorAgent(llm=creator_llm, config=LLMConfig(min_viable_candidates=8, candidate_limit=30, max_article_chars=1500))
+    creator = CreatorAgent(
+        llm=creator_llm,
+        config=LLMConfig(min_viable_candidates=8, candidate_limit=35, max_article_chars=2500),
+        target_pool_size=24,
+        max_extraction_rounds=4,
+    )
     grid_res = None
     last_grid_err = ""
-    for _ in range(2):
+    for attempt in range(1, 4):
         gen_res = creator.generate_candidates(bundle, policy)
         if gen_res.status != "success" or gen_res.pool is None:
             last_grid_err = f"Creator failed for {news_date.isoformat()}: {gen_res.warnings}"
+            print(
+                f"[{puzzle_id}] Attempt {attempt}: {last_grid_err} "
+                f"(sample_rejects={gen_res.rejection_reasons[:5]})",
+                flush=True,
+            )
             continue
-        grid_res = GridEngine(GridEngineConfig(max_search_nodes=max_grid_search_nodes, max_solutions=1)).build(
+        print(
+            f"[{puzzle_id}] Attempt {attempt}: {gen_res.pool.accepted_candidates} verified candidates "
+            f"(topics={gen_res.pool.topic_distribution})",
+            flush=True,
+        )
+        grid_res = GridEngine(GridEngineConfig(max_search_nodes=max_grid_search_nodes, max_solutions=5)).build(
             gen_res.pool, puzzle_id=puzzle_id
         )
         if grid_res.success and grid_res.solution is not None:
+            print(f"[{puzzle_id}] Grid solved: {[w.answer for w in grid_res.solution.words]}", flush=True)
             break
         last_grid_err = f"GridEngine failed for {puzzle_id}: {grid_res.diagnostics}"
+        print(f"[{puzzle_id}] Attempt {attempt}: {last_grid_err}", flush=True)
     if grid_res is None or not grid_res.success or grid_res.solution is None:
         raise RuntimeError(last_grid_err)
 
     plays = run_all_personas(grid_res.solution, bundle, player_llm)
+    print(
+        f"[{puzzle_id}] Scores: " + ", ".join(f"{p.persona}={p.words_solved}" for p in plays),
+        flush=True,
+    )
     puzzle = assemble_puzzle(grid_res.solution, plays)
     _check_no_synthetic_in_production(puzzle, creator_llm.name, production_mode)
 
@@ -105,7 +132,8 @@ def run_training_round(
     )
 
     evaluation = evaluate_puzzle(puzzle, evaluation_id=f"round-{round_num}-{news_date.isoformat()}")
-    feedback, updated_policy = LearningController().compute_update(evaluation, policy)
+    new_lessons = extract_lessons(puzzle, evaluation, llm=creator_llm)
+    feedback, updated_policy = LearningController().compute_update(evaluation, policy, new_lessons=new_lessons)
 
     entry = ImprovementLogEntry(
         evaluation_id=evaluation.evaluation_id,
@@ -121,6 +149,7 @@ def run_training_round(
         changed_fields=feedback.recommended_adjustments,
         update_applied=feedback.update_justified,
         reason=feedback.no_update_reason or (feedback.evidence[0] if feedback.evidence else ""),
+        lessons_learned=feedback.lessons_learned,
     )
 
     if feedback.update_justified:

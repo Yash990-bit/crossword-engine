@@ -15,10 +15,19 @@ class LearningController:
         self,
         evaluation: PuzzleEvaluation,
         policy: CreatorPolicy,
+        new_lessons: list[str] | None = None,
     ) -> tuple[LearningFeedback, CreatorPolicy]:
         statuses = {pe.persona_id: pe.difficulty_status for pe in evaluation.persona_evaluations}
         hard_words = [wd.word_id for wd in evaluation.word_diagnostics if wd.difficulty_signal == "missed_by_all"]
         easy_words = [wd.word_id for wd in evaluation.word_diagnostics if wd.difficulty_signal == "solved_by_all"]
+        merged_lessons = list(policy.lessons)
+        added_lessons: list[str] = []
+        for lesson in new_lessons or []:
+            clean = lesson.strip()
+            if clean and clean not in merged_lessons:
+                merged_lessons.append(clean)
+                added_lessons.append(clean)
+        merged_lessons = merged_lessons[-10:]
 
         delta = 0.0
         reason = ""
@@ -41,9 +50,22 @@ class LearningController:
                 recommended_adjustments=[],
                 evidence=["All three personas solved 5-6 words."],
                 evidence_strength="strong",
-                update_justified=False,
-                no_update_reason="All three personas achieved 5-6 target.",
+                update_justified=bool(added_lessons),
+                no_update_reason=None if added_lessons else "All three personas achieved 5-6 target.",
+                lessons_learned=added_lessons,
             )
+            if added_lessons:
+                policy = policy.model_copy(
+                    update={
+                        "metadata": policy.metadata.model_copy(
+                            update={
+                                "revision": policy.metadata.revision + 1,
+                                "last_updated_round": policy.metadata.last_updated_round + 1,
+                            }
+                        ),
+                        "lessons": merged_lessons,
+                    }
+                )
             return feedback, policy
         else:
             # Mixed outcomes: only nudge if >=2 personas agree and 0 oppose
@@ -63,9 +85,22 @@ class LearningController:
                     recommended_adjustments=[],
                     evidence=[f"Mixed outcomes: hard={evaluation.too_hard_count}, on_target={evaluation.on_target_count}, easy={evaluation.too_easy_count}."],
                     evidence_strength="weak",
-                    update_justified=False,
-                    no_update_reason="Mixed outcomes without consistent directional evidence.",
+                    update_justified=bool(added_lessons),
+                    no_update_reason=None if added_lessons else "Mixed outcomes without consistent directional evidence.",
+                    lessons_learned=added_lessons,
                 )
+                if added_lessons:
+                    policy = policy.model_copy(
+                        update={
+                            "metadata": policy.metadata.model_copy(
+                                update={
+                                    "revision": policy.metadata.revision + 1,
+                                    "last_updated_round": policy.metadata.last_updated_round + 1,
+                                }
+                            ),
+                            "lessons": merged_lessons,
+                        }
+                    )
                 return feedback, policy
 
         adjustments: list[PolicyAdjustment] = []
@@ -108,6 +143,7 @@ class LearningController:
                     }
                 ),
                 "difficulty": new_diff,
+                "lessons": merged_lessons,
             }
         )
         feedback = LearningFeedback(
@@ -120,5 +156,6 @@ class LearningController:
             evidence=[reason],
             evidence_strength=strength,  # type: ignore[arg-type]
             update_justified=True,
+            lessons_learned=added_lessons,
         )
         return feedback, updated_policy

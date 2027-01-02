@@ -9,7 +9,7 @@
   ],
   "news_provider": "guardian",
   "llm_provider": "gemini",
-  "llm_model": "gemini-flash-lite-latest",
+  "llm_model": "gemini-3.1-flash-lite",
   "output_dir": "data/training",
   "policy_path": "policies/creator_policy.json",
   "improvement_log_path": "logs/improvement_log.jsonl",

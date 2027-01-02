@@ -2,56 +2,56 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "###NEWSOM",
-    "########A",
-    "L#R###F#N",
-    "I#A###O#H",
-    "T#MARESCA",
-    "T#S#O#T#T",
-    "LEEDS#E#T",
-    "E#Y#E#R#A",
-    "R#######N"
+    "######P##",
+    "######R##",
+    "#R###RIOT",
+    "#A####C#U",
+    "#CASTLE#X",
+    "#E#T####E",
+    "##ROBOT#D",
+    "###R####O",
+    "DRAMA####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "NEWSOM",
-      "clue": "Outgoing California governor",
+      "col": 7,
+      "answer": "PRICE",
+      "clue": "The amount of money expected or required in payment.",
       "topic": "current_affairs",
       "source": {
-        "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-        "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+        "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+        "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "MANHATTAN",
-      "clue": "New York borough where an explosion occurred",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 2,
+      "answer": "RACE",
+      "clue": "A competition to see who is fastest or best.",
+      "topic": "sports",
       "source": {
-        "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-        "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+        "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+        "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
+      "id": "3A",
+      "direction": "across",
       "row": 3,
-      "col": 1,
-      "answer": "LITTLER",
-      "clue": "Darting star Luke in the PDC quarter-finals",
-      "topic": "sports",
+      "col": 6,
+      "answer": "RIOT",
+      "clue": "A violent public disturbance or a wild musical expression.",
+      "topic": "entertainment",
       "source": {
-        "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+        "title": "Punk, class and creating a riot of one’s own | Letters",
+        "url": "https://www.theguardian.com/music/2027/jan/01/punk-class-and-creating-a-riot-of-ones-own",
         "published_date": "2027-01-01"
       }
     },
@@ -59,69 +59,69 @@
       "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 3,
-      "answer": "RAMSEY",
-      "clue": "Manager beginning his reign at Bristol City",
-      "topic": "sports",
+      "col": 9,
+      "answer": "TUXEDO",
+      "clue": "Formal evening wear often worn at weddings",
+      "topic": "current_affairs",
       "source": {
-        "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-        "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "FOSTER",
-      "clue": "Surname of TV drama doctor character",
-      "topic": "entertainment",
-      "source": {
-        "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
-        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "6A",
+      "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 3,
-      "answer": "MARESCA",
-      "clue": "Italian manager in the Premier League",
-      "topic": "sports",
+      "col": 2,
+      "answer": "CASTLE",
+      "clue": "A fortified building often used as a setting for reality television games.",
+      "topic": "entertainment",
       "source": {
-        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
-        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "7D",
+      "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 5,
-      "answer": "ROSE",
-      "clue": "Famous collegiate bowl game postponed due to weather",
-      "topic": "sports",
+      "col": 4,
+      "answer": "STORM",
+      "clue": "A dramatic weather event often used as a plot device in thrillers",
+      "topic": "entertainment",
       "source": {
-        "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-        "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+        "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ROBOT",
+      "clue": "An automated machine, often associated with futuristic technology or science fiction.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 7,
+      "row": 9,
       "col": 1,
-      "answer": "LEEDS",
-      "clue": "English football club managed by Daniel Farke",
-      "topic": "sports",
+      "answer": "DRAMA",
+      "clue": "A genre of television characterized by serious narrative and emotional conflict.",
+      "topic": "entertainment",
       "source": {
-        "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-        "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+        "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
         "published_date": "2027-01-01"
       }
     }
@@ -131,98 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "8A",
-          "guess": "LEEDS"
-        },
-        {
-          "word": "1A",
-          "guess": "NEWSOM"
-        },
-        {
           "word": "2D",
-          "guess": ""
+          "guess": "RACE"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3A",
+          "guess": "RIOT"
+        },
+        {
+          "word": "5A",
+          "guess": "CASTLE"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "6D",
+          "guess": "STORM"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "8A",
+          "guess": "DRAMA"
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "NEWSOM"
+          "word": "5A",
+          "guess": "CASTLE"
         },
         {
-          "word": "8A",
-          "guess": "LEEDS"
+          "word": "7A",
+          "guess": "ROBOT"
         },
         {
-          "word": "3D",
-          "guess": "LITTLE"
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3A",
+          "guess": "RIOT"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "RACE"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "TUXEDO"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "8A",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "6D",
+          "guess": "STORM"
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": ""
+          "word": "5A",
+          "guess": "CASTLE"
         },
         {
-          "word": "8A",
-          "guess": "LEEDS"
+          "word": "7A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3A",
+          "guess": "RIOT"
         },
         {
           "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "LITTLER"
+          "guess": "RACE"
         },
         {
           "word": "4D",
-          "guess": "RAMSEY"
+          "guess": "TUXEDO"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "8A",
+          "guess": "DRAMA"
         },
         {
-          "word": "6A",
-          "guess": ""
-        },
-        {
-          "word": "7D",
-          "guess": "ROSE"
+          "word": "6D",
+          "guess": "STORM"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 8
     }
   ]
 }

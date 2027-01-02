@@ -16,6 +16,13 @@ from news.providers.base import (
     RawNewsItem,
 )
 
+# Balanced Guardian section buckets aligned with the 3 fixed personas
+BALANCED_SECTIONS: tuple[str, ...] = (
+    "sport|football",
+    "film|music|culture|tv-and-radio",
+    "politics|business|technology|world",
+)
+
 
 class GuardianProvider(NewsProvider):
     name = "guardian"
@@ -31,22 +38,58 @@ class GuardianProvider(NewsProvider):
                 f"Missing API key in environment variable {self.config.api_key_env_var}"
             )
 
+        if limit >= 6:
+            return self._fetch_balanced(news_date, limit, api_key)
+        return self._fetch_query(news_date, limit, api_key, section=None)
+
+    def _fetch_balanced(self, news_date: date, limit: int, api_key: str) -> list[RawNewsItem]:
+        per_bucket = max(2, (limit + len(BALANCED_SECTIONS) - 1) // len(BALANCED_SECTIONS))
+        seen_ids: set[str] = set()
+        combined: list[RawNewsItem] = []
+
+        for section in BALANCED_SECTIONS:
+            bucket_items = self._fetch_query(news_date, per_bucket, api_key, section=section)
+            for item in bucket_items:
+                if item.article_id not in seen_ids:
+                    seen_ids.add(item.article_id)
+                    combined.append(item)
+                    if len(combined) >= limit:
+                        return combined
+
+        if len(combined) < limit:
+            extras = self._fetch_query(news_date, limit, api_key, section=None)
+            for item in extras:
+                if item.article_id not in seen_ids:
+                    seen_ids.add(item.article_id)
+                    combined.append(item)
+                    if len(combined) >= limit:
+                        break
+        return combined
+
+    def _fetch_query(
+        self,
+        news_date: date,
+        limit: int,
+        api_key: str,
+        section: str | None,
+    ) -> list[RawNewsItem]:
         items: list[RawNewsItem] = []
         date_str = news_date.isoformat()
         page = 1
         page_size = min(limit, self.config.page_size)
 
         while len(items) < limit and page <= self.config.max_pages:
-            params = urllib.parse.urlencode(
-                {
-                    "from-date": date_str,
-                    "to-date": date_str,
-                    "show-fields": "headline,bodyText",
-                    "page": page,
-                    "page-size": page_size,
-                    "api-key": api_key,
-                }
-            )
+            query: dict[str, str | int] = {
+                "from-date": date_str,
+                "to-date": date_str,
+                "show-fields": "headline,bodyText",
+                "page": page,
+                "page-size": page_size,
+                "api-key": api_key,
+            }
+            if section:
+                query["section"] = section
+            params = urllib.parse.urlencode(query)
             url = f"{self.config.api_base_url}?{params}"
             payload = self._get_json_with_retry(url)
             response = payload.get("response")
@@ -97,7 +140,7 @@ class GuardianProvider(NewsProvider):
                 if exc.code in (401, 403):
                     raise ProviderAuthError(f"Guardian API auth failed: HTTP {exc.code}") from exc
                 if exc.code == 404:
-                    raise ProviderError(f"Guardian API endpoint not found: HTTP 404") from exc
+                    raise ProviderError("Guardian API endpoint not found: HTTP 404") from exc
                 if exc.code == 429:
                     retry_after = exc.headers.get("Retry-After") if exc.headers else None
                     if attempt >= self.config.max_retries:

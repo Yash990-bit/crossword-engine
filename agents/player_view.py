@@ -17,6 +17,7 @@ class PlayerWordView(BaseModel):
     col: int
     length: int
     clue: str
+    pattern: str = ""
 
 
 class PlayerPuzzleView(BaseModel):
@@ -42,6 +43,7 @@ def build_player_view(solution: GridSolution) -> PlayerPuzzleView:
             col=w.col,
             length=len(w.answer),
             clue=w.clue,
+            pattern="_" * len(w.answer),
         )
         for w in solution.words
     ]
@@ -51,6 +53,13 @@ def build_player_view(solution: GridSolution) -> PlayerPuzzleView:
         grid=masked_grid,
         words=words,
     )
+
+
+def word_pattern_from_grid(grid: list[str], word: GridWord) -> str:
+    """Return the visible pattern (e.g. '_A__E_') for a word from the player's private grid."""
+    dr, dc = (0, 1) if word.direction == "across" else (1, 0)
+    r0, c0 = word.row - 1, word.col - 1
+    return "".join(grid[r0 + dr * i][c0 + dc * i] for i in range(len(word.answer)))
 
 
 def reveal_word_in_grid(grid: list[str], word: GridWord) -> list[str]:

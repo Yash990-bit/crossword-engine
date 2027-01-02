@@ -2,24 +2,24 @@
   "puzzle_id": "training-2",
   "news_date": "2026-12-24",
   "grid": [
-    "##O#####C",
-    "ANXIETY#U",
-    "P#F#####S",
-    "P#A#####T",
-    "E#MIRANDA",
-    "A###A###R",
-    "L#VILLA#D",
-    "S###L####",
-    "##BAYERN#"
+    "BLOCKLIST",
+    "O####A###",
+    "A##G#D###",
+    "T##U#D###",
+    "#TRIBES##",
+    "###T#R#B#",
+    "##BADSHAH",
+    "###R###B#",
+    "####STAY#"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 3,
-      "answer": "OXFAM",
-      "clue": "Major international charity focused on alleviating global poverty",
+      "col": 1,
+      "answer": "BLOCKLIST",
+      "clue": "Restricted list of banned organizations",
       "topic": "current_affairs",
       "source": {
         "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
@@ -28,44 +28,44 @@
       }
     },
     {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "CUSTARD",
-      "clue": "Sweet creamy topping often paired with Christmas pudding",
-      "topic": "other",
+      "col": 1,
+      "answer": "BOAT",
+      "clue": "Watercraft vessel",
+      "topic": "entertainment",
       "source": {
-        "title": "Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/overstuffed-how-to-reduce-that-bloating-feeling-when-youre-too-full-at-christmas",
+        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "ANXIETY",
-      "clue": "Mental health condition involving persistent worry",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LADDERS",
+      "clue": "Equipment used by military divers to help extract trapped miners",
       "topic": "current_affairs",
       "source": {
-        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+        "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "APPEALS",
-      "clue": "Formal requests to reconsider a governing body decision",
-      "topic": "sports",
+      "row": 3,
+      "col": 4,
+      "answer": "GUITAR",
+      "clue": "Six-stringed musical instrument",
+      "topic": "entertainment",
       "source": {
-        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "title": "The 10 best folk albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
         "published_date": "2026-12-24"
       }
     },
@@ -73,27 +73,27 @@
       "id": "4A",
       "direction": "across",
       "row": 5,
-      "col": 3,
-      "answer": "MIRANDA",
-      "clue": "Comedian Hart hosting festive parlour games on BBC",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "TRIBES",
+      "clue": "Fearless debut reminded cricket observers of Alastair Cook",
+      "topic": "sports",
       "source": {
-        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "RALLY",
-      "clue": "Sudden upward movement in stock market prices",
+      "row": 6,
+      "col": 8,
+      "answer": "BABY",
+      "clue": "Very young infant",
       "topic": "current_affairs",
       "source": {
-        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "title": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
         "published_date": "2026-12-24"
       }
     },
@@ -102,12 +102,12 @@
       "direction": "across",
       "row": 7,
       "col": 3,
-      "answer": "VILLA",
-      "clue": "Premier League football club based in Aston",
-      "topic": "sports",
+      "answer": "BADSHAH",
+      "clue": "Title meaning king of kings used for a Bollywood superstar",
+      "topic": "entertainment",
       "source": {
-        "title": "Premier League: 10 things to look out for this weekend",
-        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
         "published_date": "2026-12-24"
       }
     },
@@ -115,13 +115,13 @@
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "BAYERN",
-      "clue": "Prominent German football club based in Munich",
+      "col": 5,
+      "answer": "STAY",
+      "clue": "Remain in one place",
       "topic": "sports",
       "source": {
-        "title": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
-        "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
         "published_date": "2026-12-24"
       }
     }
@@ -132,74 +132,54 @@
       "attempts": [
         {
           "word": "6A",
-          "guess": "ASTON"
+          "guess": "SHAHROKH"
         },
         {
-          "word": "7A",
-          "guess": "BAYERN"
+          "word": "6A",
+          "guess": "SHAHROKH"
         },
         {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "APPEALS"
-        },
-        {
-          "word": "3A",
-          "guess": "ANXIETY"
-        },
-        {
-          "word": "4A",
-          "guess": "MIRANDA"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "6A",
+          "guess": "SHAHRUKH"
         }
       ],
-      "gave_up": false,
-      "words_solved": 4
+      "gave_up": true,
+      "words_solved": 0
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "MIRANDA"
-        },
-        {
-          "word": "3A",
-          "guess": "ANXIETY"
-        },
-        {
           "word": "6A",
-          "guess": "ASTON"
+          "guess": "BADSHAH"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "1A",
+          "guess": "BLACKLIST"
         },
         {
-          "word": "7A",
-          "guess": "BAYERN"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "word": "1A",
+          "guess": "BLOCKLIST"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "GUITAR"
         },
         {
-          "word": "5D",
-          "guess": "RALLY"
+          "word": "7A",
+          "guess": "STAY"
+        },
+        {
+          "word": "4A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "4A",
+          "guess": "SAHIBS"
+        },
+        {
+          "word": "4A",
+          "guess": "BALBIR"
         }
       ],
       "gave_up": false,
@@ -209,40 +189,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "BAYERN"
-        },
-        {
           "word": "6A",
-          "guess": "ASTON"
+          "guess": "BADSHAH"
         },
         {
           "word": "4A",
-          "guess": "MIRANDA"
+          "guess": "TRIBE"
         },
         {
-          "word": "3A",
-          "guess": "ANXIETY"
+          "word": "1A",
+          "guess": "PROSCRIBED"
+        },
+        {
+          "word": "4A",
+          "guess": "STRAFE"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "BOAT"
         },
         {
-          "word": "2D",
-          "guess": "BRANDYBUTTER"
+          "word": "4A",
+          "guess": "FEARSOME"
         },
         {
-          "word": "3D",
-          "guess": "APPEALS"
+          "word": "4A",
+          "guess": "BRAVE"
         },
         {
-          "word": "5D",
-          "guess": "SURGE"
+          "word": "1A",
+          "guess": "BLACKLIST"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 2
     }
   ]
 }

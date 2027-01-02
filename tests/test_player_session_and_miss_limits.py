@@ -59,9 +59,9 @@ def test_exact_miss_limits_and_streak_reset(persona_id: str, limit: int) -> None
     correct_ans = next(w.answer for w in sol.words if w.id == wids[idx])
     scripted.append((wids[idx], correct_ans.lower()))  # test lowercase normalization too
     idx += 1
-    # Now `limit` consecutive misses (or until all 8 words exhausted)
-    while idx < len(wids) and len(scripted) < (limit - 1) + 1 + limit:
-        scripted.append((wids[idx], ""))
+    # Now `limit` consecutive misses (retrying unsolved words is allowed!)
+    for _ in range(limit):
+        scripted.append((wids[idx % len(wids)], ""))
         idx += 1
 
     class _ScriptedLLM(LLMProvider):

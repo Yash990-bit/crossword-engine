@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#########",
+    "STAY##P##",
+    "#U###RACE",
+    "#X##C#S##",
+    "#EMBASSY#",
+    "#D##S#I##",
+    "ROBOT#O##",
+    "####L#N##",
+    "TRAVEL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "STAY",
+      "clue": "A period of time spent in one place",
+      "topic": "sports",
+      "source": {
+        "title": "Tim Marshall obituary",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/tim-marshall-obituary",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "TUXEDO",
+      "clue": "Formal evening wear often worn at weddings or black-tie events.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "PASSION",
+      "clue": "A strong, intense emotion often depicted in dramatic television shows.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "RACE",
+      "clue": "A competition to reach a goal first",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+        "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "CASTLE",
+      "clue": "Fortified building often used as a setting for reality shows",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "EMBASSY",
+      "clue": "A diplomatic building representing a country in a foreign land.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ROBOT",
+      "clue": "Automated machine often featured in science fiction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TRAVEL",
+      "clue": "Going from one place to another for leisure",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+        "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "1A",
+          "guess": "STAY"
+        },
+        {
+          "word": "2D",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "6A",
+          "guess": "EMBASSY"
+        },
+        {
+          "word": "3D",
+          "guess": "PASSION"
+        },
+        {
+          "word": "4A",
+          "guess": "RACE"
+        },
+        {
+          "word": "5D",
+          "guess": "CASTLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STAY"
+        },
+        {
+          "word": "2D",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "3D",
+          "guess": "PASSION"
+        },
+        {
+          "word": "4A",
+          "guess": "RACE"
+        },
+        {
+          "word": "6A",
+          "guess": "EMBASSY"
+        },
+        {
+          "word": "5D",
+          "guess": "CASTLE"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAVEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "EMBASSY"
+        },
+        {
+          "word": "1A",
+          "guess": "STAY"
+        },
+        {
+          "word": "2D",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "PASSION"
+        },
+        {
+          "word": "4A",
+          "guess": "RACE"
+        },
+        {
+          "word": "5D",
+          "guess": "CASTLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -39,17 +39,16 @@ def solve_crossword(
     state = GridState()
     stats = SearchStats()
     solutions: list[list[PlacedWord]] = []
+    seen_solutions: set[frozenset[tuple[str, DirectionType, int, int]]] = set()
+    visited_states: set[frozenset[tuple[str, DirectionType, int, int]]] = set()
     used_indices: set[int] = set()
 
     def _generate_seed_placements(cand: CrosswordCandidate) -> list[PlacedWord]:
         L = len(cand.answer)
         placements: list[PlacedWord] = []
-        center_rows = sorted(range(GRID_SIZE), key=lambda r: abs(r - 4))
-        center_cols = sorted(range(GRID_SIZE), key=lambda c: abs(c - 4))
         for direction in ("across", "down"):
-            dir_count = 0
-            for r in center_rows:
-                for c in center_cols:
+            for r in range(GRID_SIZE):
+                for c in range(GRID_SIZE):
                     if direction == "across" and c + L > GRID_SIZE:
                         continue
                     if direction == "down" and r + L > GRID_SIZE:
@@ -63,11 +62,13 @@ def solve_crossword(
                             col=c,
                         )
                     )
-                    dir_count += 1
-                    if dir_count >= 3:
-                        break
-                if dir_count >= 3:
-                    break
+        # Prefer seeds whose midpoint is closest to grid center (4, 4).
+        def _dist(pw: PlacedWord) -> float:
+            mr = pw.row + (len(pw.answer) - 1) / 2.0 if pw.direction == "down" else float(pw.row)
+            mc = pw.col + (len(pw.answer) - 1) / 2.0 if pw.direction == "across" else float(pw.col)
+            return abs(mr - 4.0) + abs(mc - 4.0)
+
+        placements.sort(key=_dist)
         return placements
 
     def _generate_crossing_placements(cand: CrosswordCandidate) -> list[PlacedWord]:
@@ -107,7 +108,12 @@ def solve_crossword(
         if len(solutions) >= max_solutions or stats.limit_reached:
             return
         if depth == WORD_COUNT:
-            solutions.append(list(state.placements))
+            sol_key = frozenset(
+                (p.candidate_id, p.direction, p.row, p.col) for p in state.placements
+            )
+            if sol_key not in seen_solutions:
+                seen_solutions.add(sol_key)
+                solutions.append(list(state.placements))
             return
 
         if depth == 0:
@@ -117,6 +123,10 @@ def solve_crossword(
                 for pw in _generate_seed_placements(cand):
                     if len(solutions) >= max_solutions or stats.limit_reached:
                         return
+                    state_key = frozenset([(pw.candidate_id, pw.direction, pw.row, pw.col)])
+                    if state_key in visited_states:
+                        continue
+                    visited_states.add(state_key)
                     stats.nodes_explored += 1
                     if stats.nodes_explored >= max_search_nodes:
                         stats.limit_reached = True
@@ -129,6 +139,9 @@ def solve_crossword(
                     stats.backtracks += 1
             return
 
+        current_key = [
+            (p.candidate_id, p.direction, p.row, p.col) for p in state.placements
+        ]
         for idx, cand in enumerate(ordered):
             if idx in used_indices:
                 continue
@@ -138,6 +151,10 @@ def solve_crossword(
             for pw in placements:
                 if len(solutions) >= max_solutions or stats.limit_reached:
                     return
+                state_key = frozenset(current_key + [(pw.candidate_id, pw.direction, pw.row, pw.col)])
+                if state_key in visited_states:
+                    continue
+                visited_states.add(state_key)
                 stats.nodes_explored += 1
                 if stats.nodes_explored >= max_search_nodes:
                     stats.limit_reached = True

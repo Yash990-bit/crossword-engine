@@ -2,94 +2,52 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-31",
   "grid": [
-    "T#######B",
-    "E#C###B#E",
-    "L#U#F#R#A",
-    "E#B#A#E#T",
-    "C#ARSENAL",
-    "O###H#T#E",
-    "MADRID##S",
-    "####O####",
-    "##PANEL##"
+    "#V#PULSE#",
+    "#U####T##",
+    "#L##CLOUD",
+    "#G#B##R##",
+    "#ACADEMY#",
+    "#R#N#####",
+    "##STATUE#",
+    "###E#####",
+    "FEBRILE##"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "TELECOM",
-      "clue": "Industry category for BT, which is making its phone box calls completely free",
+      "col": 2,
+      "answer": "VULGAR",
+      "clue": "Lacking in taste or refinement; crude or offensive.",
       "topic": "current_affairs",
       "source": {
-        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "title": "Second jobs may be a boon for MPs, but they are a lifeline for many | Letters",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/second-jobs-may-be-a-boon-for-mps-but-they-are-a-lifeline-for-many",
         "published_date": "2026-12-31"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
+      "id": "2A",
+      "direction": "across",
       "row": 1,
-      "col": 9,
-      "answer": "BEATLES",
-      "clue": "Famous British rock band that famously rejected a song offered by songwriter Mitch Murray",
+      "col": 4,
+      "answer": "PULSE",
+      "clue": "A rhythmic beat or steady throb in music.",
       "topic": "entertainment",
       "source": {
-        "title": "Mitch Murray obituary",
-        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
         "published_date": "2026-12-31"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "CUBA",
-      "clue": "Caribbean island nation where US citizens were left stranded after flight disruptions",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
+      "row": 1,
       "col": 7,
-      "answer": "BRENT",
-      "clue": "International crude oil benchmark whose price jumped following security reports",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "FASHION",
-      "clue": "Industry whose year in best looks and trends is reviewed for 2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
-        "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "ARSENAL",
-      "clue": "Premier League football club that famously signed Sol Campbell on a free transfer",
+      "answer": "STORM",
+      "clue": "A period of intense public controversy or emotional turbulence.",
       "topic": "sports",
       "source": {
         "title": "Five great Premier League free transfers, from Gullit to Okocha",
@@ -98,12 +56,40 @@
       }
     },
     {
-      "id": "7A",
+      "id": "4A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "MADRID",
-      "clue": "Spanish football giant that secured the transfer of young prospect JJ Gabriel",
+      "row": 3,
+      "col": 5,
+      "answer": "CLOUD",
+      "clue": "A state of uncertainty or gloom hanging over a situation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+        "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "BANTER",
+      "clue": "Playful and friendly exchange of teasing remarks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ACADEMY",
+      "clue": "Place for training young talent",
       "topic": "sports",
       "source": {
         "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
@@ -112,16 +98,30 @@
       }
     },
     {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "STATUE",
+      "clue": "Still figure often found in a park",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "PANEL",
-      "clue": "Federal group in Washington DC that approved a controversial park renovation",
+      "col": 1,
+      "answer": "FEBRILE",
+      "clue": "Characterized by nervous excitement or intense, restless activity.",
       "topic": "current_affairs",
       "source": {
-        "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
-        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+        "title": "Don’t fight the politics of division with further division | Letter",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/dont-fight-the-politics-of-division-with-further-division",
         "published_date": "2026-12-31"
       }
     }
@@ -131,106 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "ARSENAL"
+          "word": "6A",
+          "guess": "ACADEMY"
         },
         {
-          "word": "6A",
-          "guess": "ARSENAL"
+          "word": "2A",
+          "guess": "PULSE"
+        },
+        {
+          "word": "7A",
+          "guess": "STATUE"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "VULGAR"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "3D",
+          "guess": "STORM"
         },
         {
-          "word": "8A",
-          "guess": "NCACC"
+          "word": "4A",
+          "guess": "GLOOM"
+        },
+        {
+          "word": "4A",
+          "guess": "CLOUDY"
+        },
+        {
+          "word": "4A",
+          "guess": "CLOUD"
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "TELECOM"
-        },
-        {
-          "word": "7A",
-          "guess": "MADRID"
-        },
-        {
-          "word": "8A",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": "BRENT"
-        },
-        {
-          "word": "3D",
-          "guess": "CUBA"
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "2A",
+          "guess": "PULSE"
         },
         {
           "word": "6A",
-          "guess": "ARSENAL"
+          "guess": "ACADEMY"
+        },
+        {
+          "word": "1D",
+          "guess": "VULGAR"
+        },
+        {
+          "word": "3D",
+          "guess": "STORM"
+        },
+        {
+          "word": "5D",
+          "guess": "BANTER"
+        },
+        {
+          "word": "4A",
+          "guess": "GLOOM"
+        },
+        {
+          "word": "4A",
+          "guess": "CLOUD"
+        },
+        {
+          "word": "7A",
+          "guess": "STATUE"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "TELECOM"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "CUBA"
-        },
-        {
-          "word": "4D",
-          "guess": "BRENT"
-        },
-        {
-          "word": "5D",
-          "guess": ""
-        },
-        {
           "word": "7A",
-          "guess": "MADRID"
-        },
-        {
-          "word": "8A",
-          "guess": "NCPC"
+          "guess": "STATUE"
         },
         {
           "word": "6A",
-          "guess": "ARSENAL"
+          "guess": "ACADEMY"
+        },
+        {
+          "word": "1D",
+          "guess": "VULGAR"
+        },
+        {
+          "word": "2A",
+          "guess": "TEMPO"
+        },
+        {
+          "word": "2A",
+          "guess": "PULSE"
+        },
+        {
+          "word": "3D",
+          "guess": "STORM"
+        },
+        {
+          "word": "4A",
+          "guess": "GLOOM"
+        },
+        {
+          "word": "4A",
+          "guess": "CLOUD"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

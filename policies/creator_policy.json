@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "revision": 3,
-    "last_updated_round": 3
+    "revision": 5,
+    "last_updated_round": 5
   },
   "topic_weights": {
     "sports": 0.25,
@@ -11,8 +11,20 @@
     "other": 0.25
   },
   "difficulty": {
-    "word_familiarity": 0.74,
-    "clue_directness": 0.74,
-    "clue_specificity": 0.74
-  }
+    "word_familiarity": 0.58,
+    "clue_directness": 0.58,
+    "clue_specificity": 0.58
+  },
+  "lessons": [
+    "Avoid overly specific current affairs contexts in clues like LADDERS to prevent unguessable blanks.",
+    "Ensure current affairs vocabulary has clearer cross-overs so current_affairs_fan solves more than two words.",
+    "Include more straightforward sports and current affairs entries so those personas reach the target of 5-6 solved.",
+    "Avoid overly specific niche trivia for general definitions like storms or Russian regions to prevent excessive miss streaks.",
+    "Broaden sports clues beyond specific tactical positional shifts of individual players to be more accessible.",
+    "Refine the clue for CHASE, as the frequent wrong guesses of STEEPLE and HURDLE indicate the definition pointed too strongly to steeperlechase.",
+    "Make entertainment and cinema-related clues slightly more accessible, as CINEMA and SPECIAL were missed by multiple personas.",
+    "Increase the difficulty of clues, as all personas solved every word without any wrong guesses.",
+    "Replace general definitions with more cryptic or wordplay-based clues to challenge experienced solvers.",
+    "Introduce more specific proper nouns or niche terminology to avoid universal accessibility."
+  ]
 }

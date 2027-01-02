@@ -21,6 +21,8 @@ def parse_player_guess(raw_text: str) -> PlayerGuess:
         data = json.loads(cleaned)
     except json.JSONDecodeError as exc:
         raise LLMError(f"Invalid JSON from player LLM: {exc}") from exc
+    if isinstance(data, list) and data and isinstance(data[0], dict):
+        data = data[0]
     try:
         return PlayerGuess.model_validate(data)
     except ValidationError as exc:

@@ -45,3 +45,4 @@ class CreatorPolicy(BaseModel):
     metadata: PolicyMetadata = Field(default_factory=PolicyMetadata)
     topic_weights: TopicWeights = Field(default_factory=TopicWeights)
     difficulty: DifficultyParameters = Field(default_factory=DifficultyParameters)
+    lessons: list[str] = Field(default_factory=list)

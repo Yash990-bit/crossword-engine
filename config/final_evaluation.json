@@ -15,7 +15,7 @@
   ],
   "news_provider": "guardian",
   "llm_provider": "gemini",
-  "llm_model": "gemini-flash-lite-latest",
+  "llm_model": "gemini-3.1-flash-lite",
   "output_dir": "submission/puzzles",
   "policy_path": "policies/creator_policy.json",
   "max_grid_search_nodes": 250000,

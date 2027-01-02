@@ -48,4 +48,12 @@ class ImprovementLogger:
                 f"| {e.evaluation_id} | {e.news_date.isoformat()} | {sp} | {ent} | {ca} | "
                 f"{e.overall_status} | {e.update_applied} | {rev} |"
             )
+        any_lessons = any(e.lessons_learned for e in entries)
+        if any_lessons:
+            lines.extend(["", "## Lessons Learned Per Round", ""])
+            for e in entries:
+                if e.lessons_learned:
+                    lines.append(f"### {e.evaluation_id} ({e.news_date.isoformat()})")
+                    for lesson in e.lessons_learned:
+                        lines.append(f"- {lesson}")
         return "\n".join(lines) + "\n"

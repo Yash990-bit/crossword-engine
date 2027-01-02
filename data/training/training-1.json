@@ -2,28 +2,28 @@
   "puzzle_id": "training-1",
   "news_date": "2026-12-23",
   "grid": [
-    "###M#C###",
-    "SORATA#T#",
-    "A##I#R#A#",
-    "N##N#N#H#",
-    "##BESSENT",
-    "##A####O#",
-    "CARMEL#O#",
-    "##R####N#",
-    "##Y######"
+    "ARTETA###",
+    "##O######",
+    "CARMEL###",
+    "##B###K##",
+    "#FITCHET#",
+    "##T#H#R##",
+    "SETHI#R##",
+    "####P####",
+    "##COSMOS#"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 4,
-      "answer": "MAINE",
-      "clue": "US state where an ICE agent was fired after a fatal shooting",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "ARTETA",
+      "clue": "Arsenal manager Mikel",
+      "topic": "sports",
       "source": {
-        "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
         "published_date": "2026-12-23"
       }
     },
@@ -31,55 +31,41 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "CARNS",
-      "clue": "Al ___, Labour MP whose military medals were stolen",
+      "col": 3,
+      "answer": "TORBITT",
+      "clue": "Former political aide Matthew sentenced for fraud",
       "topic": "current_affairs",
       "source": {
-        "title": "Labour MP Al Carns says thieves stole all his military medals in Dorset burglary",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
+      "row": 3,
       "col": 1,
-      "answer": "SORATA",
-      "clue": "Bolivian municipality where miners were trapped by floods",
-      "topic": "current_affairs",
+      "answer": "CARMEL",
+      "clue": "California coastal city where Clint Eastwood served as mayor",
+      "topic": "entertainment",
       "source": {
-        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "SAN",
-      "clue": "___ Francisco, California city bracing for king tides",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "TAHNOON",
-      "clue": "Sheikh ___ bin Zayed al-Nahyan",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 7,
+      "answer": "KERR",
+      "clue": "Star striker Sam who returned to Chelsea",
+      "topic": "sports",
       "source": {
-        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
         "published_date": "2026-12-23"
       }
     },
@@ -87,41 +73,55 @@
       "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 3,
-      "answer": "BESSENT",
-      "clue": "Scott, the US Treasury Secretary",
+      "col": 2,
+      "answer": "FITCHET",
+      "clue": "Methodist church minister Andy",
       "topic": "current_affairs",
       "source": {
-        "title": "US and China agree to extend trade truce for another six months",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+        "title": "The Christmas story is a rebuttal to the hard right | Letter",
+        "url": "https://www.theguardian.com/world/2026/dec/23/the-christmas-story-is-a-rebuttal-to-the-hard-right",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "5D",
+      "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 3,
-      "answer": "BARRY",
-      "clue": "Keane who played Van Gerwen at the PDC World Championship",
-      "topic": "sports",
+      "col": 5,
+      "answer": "CHIPS",
+      "clue": "Advanced semiconductor components central to US-China trade tensions",
+      "topic": "current_affairs",
       "source": {
-        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
-        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
       "row": 7,
       "col": 1,
-      "answer": "CARMEL",
-      "clue": "___-by-the-Sea, California town where Clint Eastwood was mayor",
+      "answer": "SETHI",
+      "clue": "Pakistani American vocalist Ali",
       "topic": "entertainment",
       "source": {
-        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "title": "The 10 best global albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "COSMOS",
+      "clue": "Famous New York soccer club suspending operations",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
         "published_date": "2026-12-23"
       }
     }
@@ -131,102 +131,102 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "BESSENT"
+          "word": "1A",
+          "guess": "ARTETA"
         },
         {
-          "word": "5D",
-          "guess": "KEANE"
+          "word": "3A",
+          "guess": "CARMEL"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "8A",
+          "guess": "COSMOS"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "7A",
+          "guess": "AJAZ"
+        },
+        {
+          "word": "7A",
+          "guess": "FAZAL"
+        },
+        {
+          "word": "7A",
+          "guess": "FAZIL"
         }
       ],
       "gave_up": true,
-      "words_solved": 1
+      "words_solved": 3
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "CARMEL"
+          "word": "1A",
+          "guess": "ARTETA"
         },
         {
           "word": "3A",
-          "guess": "ORURO"
-        },
-        {
-          "word": "1D",
-          "guess": ""
+          "guess": "CARMEL"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "TAYLOR"
         },
         {
-          "word": "3D",
-          "guess": "SAN"
+          "word": "2D",
+          "guess": "TURNER"
         },
         {
-          "word": "4D",
-          "guess": ""
+          "word": "2D",
+          "guess": "TORRICE"
         },
         {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": "KEANE"
+          "word": "2D",
+          "guess": "TARNAST"
         }
       ],
-      "gave_up": false,
+      "gave_up": true,
       "words_solved": 2
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "BESSENT"
+          "word": "1A",
+          "guess": "ARTETA"
         },
         {
           "word": "3A",
-          "guess": "SORATA"
-        },
-        {
-          "word": "6A",
           "guess": "CARMEL"
         },
         {
-          "word": "1D",
-          "guess": "MAINE"
-        },
-        {
           "word": "2D",
-          "guess": "CARNS"
-        },
-        {
-          "word": "3D",
-          "guess": "SAN"
+          "guess": "TORBITT"
         },
         {
           "word": "4D",
-          "guess": "TAHNOON"
+          "guess": "KERR"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "5A",
+          "guess": "FITCHET"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "7A",
+          "guess": "AZIZI"
+        },
+        {
+          "word": "7A",
+          "guess": "ASANI"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     }
   ]
 }

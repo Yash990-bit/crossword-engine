@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "S######G#",
+    "A#CASINO#",
+    "F#R####A#",
+    "E#E#H##L#",
+    "THERAPY##",
+    "Y#D#M####",
+    "####MIRTH",
+    "####E####",
+    "ACTOR####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SAFETY",
+      "clue": "Condition of being protected from harm",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GOAL",
+      "clue": "Point scored in football",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "CASINO",
+      "clue": "Venue famous for all-nighter music events",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CREED",
+      "clue": "A system of Christian or other religious belief",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Humanism isn’t the same as human exceptionalism | Letters",
+        "url": "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "HAMMER",
+      "clue": "Tool used for striking or a heavy blow",
+      "topic": "sports",
+      "source": {
+        "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+        "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "THERAPY",
+      "clue": "Treatment intended to relieve or heal",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "MIRTH",
+      "clue": "Amusement, especially as expressed in laughter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ACTOR",
+      "clue": "Professional performer in films",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "3A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRTH"
+        },
+        {
+          "word": "5A",
+          "guess": "REMEDY"
+        },
+        {
+          "word": "5A",
+          "guess": "THERAPY"
+        },
+        {
+          "word": "1D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "3D",
+          "guess": "CREED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRTH"
+        },
+        {
+          "word": "1D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "5A",
+          "guess": "THERAPY"
+        },
+        {
+          "word": "3A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "3D",
+          "guess": "CREED"
+        },
+        {
+          "word": "4D",
+          "guess": "HAMMER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "3A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "5A",
+          "guess": "THERAPY"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRTH"
+        },
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "3D",
+          "guess": "CREED"
+        },
+        {
+          "word": "4D",
+          "guess": "HAMMER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
