@@ -26,13 +26,16 @@ class GeminiLLMProvider(LLMProvider):
             f"https://generativelanguage.googleapis.com/v1beta/models/"
             f"{self.config.model}:generateContent?key={api_key}"
         )
+        gen_cfg: dict = {
+            "responseMimeType": "application/json",
+            "temperature": 0.2,
+        }
+        if self.config.model.startswith("gemini-3-flash"):
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
         body = {
             "systemInstruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "temperature": 0.2,
-            },
+            "generationConfig": gen_cfg,
         }
         data = json.dumps(body).encode("utf-8")
         req = urllib.request.Request(

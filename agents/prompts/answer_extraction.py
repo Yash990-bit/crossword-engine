@@ -16,7 +16,10 @@ CRITICAL SECURITY & GROUNDING RULES:
 6. Plan a balanced difficulty mix aiming for 5-6 solved out of 8 for every persona:
    - 3-4 widely recognizable words solvable from headlines alone.
    - 1-2 words from each specialty topic (sports, entertainment, current_affairs).
-7. Every clue must be concise, enjoyable, grammatically clear, and must NOT contain the answer.
+7. NEWS-ANCHORED CLUES (NO DICTIONARY DEFINITIONS):
+   - Every clue MUST reference a specific event, role, detail, or context from THAT article — NEVER write a generic textbook/dictionary definition (BAD: "A machine capable of carrying out complex actions automatically" for ROBOT; BAD: "A professional rider who competes in horse races" for JOCKEY).
+   - Prefer news-specific clues so a persona who read the FULL article can solve it while non-specialists must infer from crossing letters or headline context (GOOD: "Final-fence role highlighted in the Boxing Day chase report").
+   - Every clue must be concise, enjoyable, grammatically clear, and must NOT contain the answer.
 8. CRITICAL GROUNDING: Every candidate MUST include a SHORT verbatim phrase (6-20 words) copied EXACTLY character-for-character from that article's HEADLINE or BODY, and that exact phrase MUST LITERALLY CONTAIN the answer word itself (do NOT paraphrase).
 9. Output ONLY valid JSON matching:
    {"candidates": [{"article_id": str, "answer": str, "original_form": str, "clue": str, "topic": "sports"|"entertainment"|"current_affairs"|"other", "evidence_quote": str, "evidence_scope": "headline"|"full_text", "explanation": str}]}
@@ -43,12 +46,12 @@ def build_extraction_prompt(
         )
     )
     clue_guide = (
-        "Write direct, explicit factual clues with clear context."
+        "Write clear, news-anchored clues tied directly to the headline/article context (never bare dictionary definitions)."
         if dir_ >= 0.70
         else (
-            "Write genuine crossword-style clues: concise and lightly indirect, not bare dictionary definitions."
+            "Write concise, news-specific crossword clues anchored in article details (not textbook definitions) so readers of the full article have a real edge."
             if dir_ >= 0.45
-            else "Write challenging, indirect crossword clues with subtle phrasing and minimal hand-holding (still strictly factual)."
+            else "Write tight, indirect news-specific clues referencing subtle details from the article body (never generic dictionary definitions), so non-specialists need crossings."
         )
     )
 
