@@ -1,86 +1,86 @@
 {
   "puzzle_id": "training-5",
-  "news_date": "2026-12-24",
+  "news_date": "2026-12-27",
   "grid": [
-    "##CLAUDE#",
-    "##H#####K",
-    "J#A#DUBAI",
-    "A#T#####M",
-    "M#BUFFALO",
-    "A#O###S#N",
-    "I#T###T#O",
-    "CISCO#O##",
-    "A#####N##"
+    "RASHFORD#",
+    "I######U#",
+    "P####S#N#",
+    "L##A#L#N#",
+    "E#GREAVES",
+    "Y##T#D###",
+    "#SKENES##",
+    "###T#####",
+    "##CAMERON"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 3,
-      "answer": "CLAUDE",
-      "clue": "AI model mentioned alongside GPT and Gemini",
-      "topic": "other",
+      "col": 1,
+      "answer": "RASHFORD",
+      "clue": "Marcus who scored a goal for Manchester United against Nottingham Forest",
+      "topic": "sports",
       "source": {
-        "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-        "published_date": "2026-12-24"
+        "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+        "published_date": "2026-12-27"
       }
     },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "CHATBOTS",
-      "clue": "AI programs that vulnerable people are turning to",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "RIPLEY",
+      "clue": "Sci-fi film heroine famously played by Sigourney Weaver",
+      "topic": "entertainment",
       "source": {
-        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-        "published_date": "2026-12-24"
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "KIMONO",
-      "clue": "Bathrobe style loved by Gail Simmons",
-      "topic": "other",
+      "row": 1,
+      "col": 8,
+      "answer": "DUNNE",
+      "clue": "Livvy who announced her engagement to MLB star Paul Skenes",
+      "topic": "sports",
       "source": {
-        "title": "‘I have never loved or used anything more in my kitchen’: Gail Simmons takes us shopping",
-        "url": "https://www.theguardian.com/thefilter-us/2026/dec/24/shop-with-me-gail-simmons",
-        "published_date": "2026-12-24"
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
       }
     },
     {
       "id": "3D",
       "direction": "down",
       "row": 3,
-      "col": 1,
-      "answer": "JAMAICA",
-      "clue": "Home nation of football player Bunny Shaw",
+      "col": 6,
+      "answer": "SLADE",
+      "clue": "Henry who kicked a late penalty for Exeter in rugby union",
       "topic": "sports",
       "source": {
-        "title": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
-        "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-        "published_date": "2026-12-24"
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-27"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "DUBAI",
-      "clue": "City where Jake Paul was knocked out",
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "ARTETA",
+      "clue": "Mikel who manages Arsenal in the Premier League",
       "topic": "sports",
       "source": {
-        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-        "published_date": "2026-12-24"
+        "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+        "published_date": "2026-12-27"
       }
     },
     {
@@ -88,41 +88,41 @@
       "direction": "across",
       "row": 5,
       "col": 3,
-      "answer": "BUFFALO",
-      "clue": "New York city facing heavy lake-effect snow",
-      "topic": "current_affairs",
+      "answer": "GREAVES",
+      "clue": "Beau who made history as the first woman to reach the PDC World Championship last 16",
+      "topic": "sports",
       "source": {
-        "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-        "published_date": "2026-12-24"
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
-      "answer": "ASTON",
-      "clue": "First half of a Premier League club from Birmingham",
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SKENES",
+      "clue": "Paul who is an MLB star and fiancé of Livvy Dunne",
       "topic": "sports",
       "source": {
-        "title": "Premier League: 10 things to look out for this weekend",
-        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-        "published_date": "2026-12-24"
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 1,
-      "answer": "CISCO",
-      "clue": "Tech firm leading the Wall Street rally alongside IBM",
-      "topic": "current_affairs",
+      "row": 9,
+      "col": 3,
+      "answer": "CAMERON",
+      "clue": "James who directed films like The Terminator and Aliens",
+      "topic": "entertainment",
       "source": {
-        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-        "published_date": "2026-12-24"
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
       }
     }
   ],
@@ -131,81 +131,81 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "DUBAI"
+          "word": "6A",
+          "guess": "SKENES"
         },
         {
           "word": "1A",
-          "guess": "GEMINI"
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "7A",
+          "guess": "CAMERON"
+        },
+        {
+          "word": "5A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "LIVVY"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "7A",
-          "guess": "IBM"
+          "word": "3D",
+          "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 1
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "CLAUDE"
-        },
-        {
-          "word": "7A",
-          "guess": "APPLE"
-        },
-        {
-          "word": "4A",
-          "guess": "DUBAI"
+          "guess": "RASHFORD"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "RIPLEY"
         },
         {
           "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": "BUFFALO"
+          "guess": "SKENES"
         },
         {
           "word": "3D",
-          "guess": "JAMAICA"
+          "guess": ""
         },
         {
-          "word": "6D",
+          "word": "4D",
+          "guess": "MIKEL"
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 4
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "CISCO"
-        },
-        {
-          "word": "1A",
-          "guess": "CLAUDE"
-        },
-        {
-          "word": "4A",
-          "guess": "MIAMI"
+          "word": "4D",
+          "guess": "ARTETA"
         },
         {
           "word": "1D",
+          "guess": "SIGOURNEY"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
@@ -218,15 +218,19 @@
         },
         {
           "word": "5A",
-          "guess": "BUFFALO"
+          "guess": ""
         },
         {
-          "word": "6D",
-          "guess": "ASTON"
+          "word": "7A",
+          "guess": "CAMERON"
+        },
+        {
+          "word": "6A",
+          "guess": "SKENES"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 3
     }
   ]
 }

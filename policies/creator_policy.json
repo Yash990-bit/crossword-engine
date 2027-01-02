@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "revision": 4,
-    "last_updated_round": 4
+    "revision": 3,
+    "last_updated_round": 3
   },
   "topic_weights": {
     "sports": 0.25,

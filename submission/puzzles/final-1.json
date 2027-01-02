@@ -1,30 +1,30 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-28",
+  "news_date": "2026-12-30",
   "grid": [
-    "#HAVANA##",
-    "###A#####",
-    "#TENEO###",
-    "A##C##S#M",
-    "L#PEREIRA",
-    "T#####E#C",
-    "O#####R#R",
-    "N#####R#O",
-    "ARBELOA#N"
+    "THIAGO###",
+    "###R###T#",
+    "CEASEFIRE",
+    "A##E#A#A#",
+    "S##NORRIS",
+    "T##A#A#T#",
+    "R##L#G#O#",
+    "O####E#R#",
+    "STUDY##S#"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "HAVANA",
-      "clue": "Cuban port city targeted by US strikes",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "THIAGO",
+      "clue": "Brentford forward Igor",
+      "topic": "sports",
       "source": {
-        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
-        "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
-        "published_date": "2026-12-28"
+        "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+        "published_date": "2026-12-30"
       }
     },
     {
@@ -32,97 +32,97 @@
       "direction": "down",
       "row": 1,
       "col": 4,
-      "answer": "VANCE",
-      "clue": "US vice-president JD ___",
-      "topic": "current_affairs",
+      "answer": "ARSENAL",
+      "clue": "North London football club",
+      "topic": "sports",
       "source": {
-        "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-        "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-        "published_date": "2026-12-28"
+        "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+        "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+        "published_date": "2026-12-30"
       }
     },
     {
-      "id": "3A",
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "TRAITORS",
+      "clue": "Popular television deception game show",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
       "direction": "across",
       "row": 3,
-      "col": 2,
-      "answer": "TENEO",
-      "clue": "Restructuring advisers handling Poundstretcher",
+      "col": 1,
+      "answer": "CEASEFIRE",
+      "clue": "Temporary halt to military conflict",
       "topic": "current_affairs",
       "source": {
-        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-        "published_date": "2026-12-28"
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
+      "row": 3,
       "col": 1,
-      "answer": "ALTONA",
-      "clue": "Melbourne beach suburb of tragic jetski collision",
-      "topic": "other",
+      "answer": "CASTROS",
+      "clue": "Prominent political family in Cuba",
+      "topic": "current_affairs",
       "source": {
-        "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-        "published_date": "2026-12-28"
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 7,
-      "answer": "SIERRA",
-      "clue": "Mountain crest in California expecting heavy snow",
+      "row": 3,
+      "col": 6,
+      "answer": "FARAGE",
+      "clue": "British political leader Nigel",
       "topic": "current_affairs",
       "source": {
-        "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
-        "url": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
-        "published_date": "2026-12-28"
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "MACRON",
-      "clue": "French leader who condemned US actions in Cuba",
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "NORRIS",
+      "clue": "Formula One driver Lando",
       "topic": "current_affairs",
       "source": {
-        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-        "published_date": "2026-12-28"
+        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "PEREIRA",
-      "clue": "Manager Vítor linked with Fulham",
-      "topic": "sports",
-      "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
       "row": 9,
       "col": 1,
-      "answer": "ARBELOA",
-      "clue": "Under-fire manager at Fulham",
-      "topic": "sports",
+      "answer": "STUDY",
+      "clue": "Research investigation into medical success rates",
+      "topic": "entertainment",
       "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-        "published_date": "2026-12-28"
+        "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+        "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+        "published_date": "2026-12-30"
       }
     }
   ],
@@ -131,85 +131,101 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "8A",
-          "guess": "ARBELOA"
+          "word": "1A",
+          "guess": "THIAGO"
         },
         {
           "word": "7A",
-          "guess": "VITORPEREIRA"
+          "guess": "AUDIT"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "6A",
+          "guess": "LANDO"
         },
         {
-          "word": "2D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 1
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": "HAVANA"
-        },
-        {
-          "word": "7A",
-          "guess": "PEREIRA"
-        },
-        {
-          "word": "8A",
-          "guess": "ARBELOA"
+          "word": "4A",
+          "guess": "CEASEFIRE"
         },
         {
           "word": "2D",
-          "guess": "VANCE"
+          "guess": "ARSENAL"
         },
         {
-          "word": "3A",
-          "guess": "TENEZ"
+          "word": "3D",
+          "guess": "TRAITORS"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "CASTROS"
         },
         {
           "word": "5D",
-          "guess": "SIERRA"
-        },
-        {
-          "word": "6D",
-          "guess": "MACRON"
+          "guess": "FARAGE"
         }
       ],
       "gave_up": false,
       "words_solved": 6
     },
     {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NORRIS"
+        },
+        {
+          "word": "1A",
+          "guess": "THIAGO"
+        },
+        {
+          "word": "7A",
+          "guess": "AUDIT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "4A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "HAVANA"
+          "guess": "THIAGO"
         },
         {
-          "word": "3A",
-          "guess": "TENEO"
+          "word": "4A",
+          "guess": "CEASEFIRE"
         },
         {
-          "word": "7A",
-          "guess": "PEREIRA"
-        },
-        {
-          "word": "8A",
-          "guess": "PEREIRA"
+          "word": "6A",
+          "guess": "LANDO"
         },
         {
           "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
@@ -221,12 +237,12 @@
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 3
+      "gave_up": true,
+      "words_solved": 2
     }
   ]
 }

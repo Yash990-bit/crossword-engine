@@ -1,100 +1,100 @@
 {
   "puzzle_id": "final-2",
-  "news_date": "2026-12-29",
+  "news_date": "2026-12-31",
   "grid": [
-    "###SOUCEK",
-    "#######I#",
-    "THERANOS#",
-    "###U###E#",
-    "THYLACINE",
-    "###L#R#K#",
-    "MYKI#O#O#",
-    "#####S#T#",
-    "GRAVES###"
+    "T#######B",
+    "E#C###B#E",
+    "L#U#F#R#A",
+    "E#B#A#E#T",
+    "C#ARSENAL",
+    "O###H#T#E",
+    "MADRID##S",
+    "####O####",
+    "##PANEL##"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "SOUCEK",
-      "clue": "Tomas who scored a goal for West Ham",
-      "topic": "sports",
+      "col": 1,
+      "answer": "TELECOM",
+      "clue": "Industry category for BT, which is making its phone box calls completely free",
+      "topic": "current_affairs",
       "source": {
-        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch – as it happened",
-        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-        "published_date": "2026-12-29"
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "EISENKOT",
-      "clue": "Gadi, Israel's new prime minister",
-      "topic": "current_affairs",
+      "col": 9,
+      "answer": "BEATLES",
+      "clue": "Famous British rock band that famously rejected a song offered by songwriter Mitch Murray",
+      "topic": "entertainment",
       "source": {
-        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-        "published_date": "2026-12-29"
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "THERANOS",
-      "clue": "Disgraced blood-testing startup founded by Elizabeth Holmes",
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CUBA",
+      "clue": "Caribbean island nation where US citizens were left stranded after flight disruptions",
       "topic": "current_affairs",
       "source": {
-        "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
-        "published_date": "2026-12-29"
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "RULLI",
-      "clue": "Gerónimo, goalkeeper who made a decisive contribution for Manchester City",
-      "topic": "sports",
+      "row": 2,
+      "col": 7,
+      "answer": "BRENT",
+      "clue": "International crude oil benchmark whose price jumped following security reports",
+      "topic": "current_affairs",
       "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-        "published_date": "2026-12-29"
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "THYLACINE",
-      "clue": "Preserved extinct marsupial specimen in Australian museum",
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "FASHION",
+      "clue": "Industry whose year in best looks and trends is reviewed for 2026",
       "topic": "entertainment",
       "source": {
-        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
-        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
-        "published_date": "2026-12-29"
+        "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+        "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
+      "id": "6A",
+      "direction": "across",
       "row": 5,
-      "col": 6,
-      "answer": "CROSS",
-      "clue": "Rob who defeated Beau Greaves at World Darts Championship",
+      "col": 3,
+      "answer": "ARSENAL",
+      "clue": "Premier League football club that famously signed Sol Campbell on a free transfer",
       "topic": "sports",
       "source": {
-        "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
-        "published_date": "2026-12-29"
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+        "published_date": "2026-12-31"
       }
     },
     {
@@ -102,27 +102,27 @@
       "direction": "across",
       "row": 7,
       "col": 1,
-      "answer": "MYKI",
-      "clue": "Victorian public transport pass system",
-      "topic": "current_affairs",
+      "answer": "MADRID",
+      "clue": "Spanish football giant that secured the transfer of young prospect JJ Gabriel",
+      "topic": "sports",
       "source": {
-        "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027",
-        "published_date": "2026-12-29"
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "GRAVES",
-      "clue": "Kailum, Australian writer accused of using generative AI",
+      "col": 3,
+      "answer": "PANEL",
+      "clue": "Federal group in Washington DC that approved a controversial park renovation",
       "topic": "current_affairs",
       "source": {
-        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-        "published_date": "2026-12-29"
+        "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+        "published_date": "2026-12-31"
       }
     }
   ],
@@ -131,102 +131,106 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "RULLI"
-        },
-        {
-          "word": "1A",
-          "guess": "SOUCEK"
-        },
-        {
-          "word": "6D",
-          "guess": "CROSS"
-        },
-        {
           "word": "7A",
-          "guess": "MYKI"
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "8A",
-          "guess": "SINGER"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 4
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "7A",
-          "guess": "MYKI"
-        },
-        {
-          "word": "1A",
-          "guess": "TOMASSO"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "guess": "NCACC"
         }
       ],
       "gave_up": true,
       "words_solved": 1
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "TELECOM"
+        },
+        {
           "word": "7A",
-          "guess": "MYKI"
-        },
-        {
-          "word": "1A",
-          "guess": "SOUCEK"
-        },
-        {
-          "word": "3A",
-          "guess": "THERANOS"
+          "guess": "MADRID"
         },
         {
           "word": "8A",
-          "guess": "GRAVES"
-        },
-        {
-          "word": "5A",
-          "guess": "THYLACINE"
+          "guess": "TRUMP"
         },
         {
           "word": "2D",
-          "guess": "EISENKOT"
+          "guess": ""
         },
         {
           "word": "4D",
-          "guess": "PETRO"
+          "guess": "BRENT"
         },
         {
-          "word": "6D",
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
           "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TELECOM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "BRENT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "8A",
+          "guess": "NCPC"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
     }
   ]
 }

@@ -1,86 +1,86 @@
 {
   "puzzle_id": "training-1",
-  "news_date": "2026-12-20",
+  "news_date": "2026-12-23",
   "grid": [
-    "##CUMANI#",
-    "##O######",
-    "B#T#L####",
-    "U#T#I#W##",
-    "R#ONTARIO",
-    "N#N#T#E#N",
-    "H###L#N#E",
-    "AUSTEN##I",
-    "M###R###L"
+    "###M#C###",
+    "SORATA#T#",
+    "A##I#R#A#",
+    "N##N#N#H#",
+    "##BESSENT",
+    "##A####O#",
+    "CARMEL#O#",
+    "##R####N#",
+    "##Y######"
   ],
   "words": [
-    {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 3,
-      "answer": "CUMANI",
-      "clue": "Luca who trained over 2,000 winners in Britain",
-      "topic": "sports",
-      "source": {
-        "title": "Luca Cumani obituary",
-        "url": "https://www.theguardian.com/sport/2026/dec/20/luca-cumani-obituary",
-        "published_date": "2026-12-20"
-      }
-    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "COTTON",
-      "clue": "Organic material used for cozy socks",
-      "topic": "other",
+      "col": 4,
+      "answer": "MAINE",
+      "clue": "US state where an ICE agent was fired after a fatal shooting",
+      "topic": "current_affairs",
       "source": {
-        "title": "The 20 best warm, snuggly gift ideas for someone who lives to be cozy",
-        "url": "https://www.theguardian.com/thefilter-us/2026/nov/18/best-cozy-gifts-always-cold-person",
-        "published_date": "2026-12-20"
+        "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "BURNHAM",
-      "clue": "Andy who proposed House of Lords reforms",
+      "row": 1,
+      "col": 6,
+      "answer": "CARNS",
+      "clue": "Al ___, Labour MP whose military medals were stolen",
       "topic": "current_affairs",
       "source": {
-        "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
-        "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-        "published_date": "2026-12-20"
+        "title": "Labour MP Al Carns says thieves stole all his military medals in Dorset burglary",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SORATA",
+      "clue": "Bolivian municipality where miners were trapped by floods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "LITTLER",
-      "clue": "Luke who went through after Beau Greaves' win",
-      "topic": "sports",
+      "row": 2,
+      "col": 1,
+      "answer": "SAN",
+      "clue": "___ Francisco, California city bracing for king tides",
+      "topic": "current_affairs",
       "source": {
-        "title": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
-        "published_date": "2026-12-20"
+        "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 7,
-      "answer": "WREN",
-      "clue": "Caroline who had past tweets mocking Trump surface",
+      "row": 2,
+      "col": 8,
+      "answer": "TAHNOON",
+      "clue": "Sheikh ___ bin Zayed al-Nahyan",
       "topic": "current_affairs",
       "source": {
-        "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-        "published_date": "2026-12-20"
+        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
       }
     },
     {
@@ -88,41 +88,41 @@
       "direction": "across",
       "row": 5,
       "col": 3,
-      "answer": "ONTARIO",
-      "clue": "Great Lake on the US-Canadian border",
+      "answer": "BESSENT",
+      "clue": "Scott, the US Treasury Secretary",
       "topic": "current_affairs",
       "source": {
-        "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-        "published_date": "2026-12-20"
+        "title": "US and China agree to extend trade truce for another six months",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
       "row": 5,
-      "col": 9,
-      "answer": "ONEIL",
-      "clue": "Gary who was sacked as Ipswich manager after six months",
+      "col": 3,
+      "answer": "BARRY",
+      "clue": "Keane who played Van Gerwen at the PDC World Championship",
       "topic": "sports",
       "source": {
-        "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-        "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
-        "published_date": "2026-12-20"
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "7A",
+      "id": "6A",
       "direction": "across",
-      "row": 8,
+      "row": 7,
       "col": 1,
-      "answer": "AUSTEN",
-      "clue": "Jane who wrote Pride and Prejudice",
+      "answer": "CARMEL",
+      "clue": "___-by-the-Sea, California town where Clint Eastwood was mayor",
       "topic": "entertainment",
       "source": {
-        "title": "The Other Bennet Sister: Becoming Mrs Hayward review – forget Pride and Prejudice … this is belting TV",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv",
-        "published_date": "2026-12-20"
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
       }
     }
   ],
@@ -131,19 +131,19 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "CUMANI"
+          "word": "5A",
+          "guess": "BESSENT"
+        },
+        {
+          "word": "5D",
+          "guess": "KEANE"
         },
         {
           "word": "1D",
-          "guess": "WOOLEN"
-        },
-        {
-          "word": "2D",
           "guess": ""
         },
         {
-          "word": "3D",
+          "word": "2D",
           "guess": ""
         }
       ],
@@ -154,12 +154,12 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "AUSTEN"
+          "word": "6A",
+          "guess": "CARMEL"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "3A",
+          "guess": "ORURO"
         },
         {
           "word": "1D",
@@ -171,50 +171,62 @@
         },
         {
           "word": "3D",
-          "guess": "LITTLE"
+          "guess": "SAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "KEANE"
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 2
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "AUSTEN"
-        },
-        {
-          "word": "1A",
-          "guess": "CUMANI"
-        },
-        {
-          "word": "2D",
-          "guess": "BURNHAM"
-        },
-        {
-          "word": "3D",
-          "guess": "LITTLER"
-        },
-        {
-          "word": "4D",
-          "guess": "WREN"
-        },
-        {
           "word": "5A",
-          "guess": "ONTARIO"
+          "guess": "BESSENT"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "3A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "6A",
+          "guess": "CARMEL"
         },
         {
           "word": "1D",
+          "guess": "MAINE"
+        },
+        {
+          "word": "2D",
+          "guess": "CARNS"
+        },
+        {
+          "word": "3D",
+          "guess": "SAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TAHNOON"
+        },
+        {
+          "word": "5D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ]
 }
