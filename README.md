@@ -57,7 +57,13 @@ export GEMINI_API_KEY="your_gemini_api_key"
 
 ## Running the System
 
-### Run Automated Test Suite (138 tests)
+### Launch Interactive Web UI (Play, Persona Replay & Learning Loop)
+```bash
+.venv/bin/python -m ui.server
+```
+Open `http://127.0.0.1:8765` to play any generated crossword, step through each persona's attempts and miss streaks, and inspect the 5-round self-improvement chart and learned lessons (zero extra dependencies).
+
+### Run Automated Test Suite (140 tests)
 ```bash
 .venv/bin/python -m pytest -v
 ```

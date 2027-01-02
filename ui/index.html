@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crossword Engine — Daily News Crossword & Learning Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div>
+          <p class="eyebrow">dubdub AI Engineer Assignment</p>
+          <h1>Crossword Engine</h1>
+        </div>
+        <div class="masthead-controls">
+          <label class="select-label" for="puzzle-select">Puzzle</label>
+          <select id="puzzle-select" aria-label="Select puzzle"></select>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Workspace views">
+        <button class="tab active" role="tab" aria-selected="true" data-view="play">
+          Play &amp; Clues
+        </button>
+        <button class="tab" role="tab" aria-selected="false" data-view="replay">
+          Persona Replay
+        </button>
+        <button class="tab" role="tab" aria-selected="false" data-view="learning">
+          Self-Improvement Loop
+        </button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="view-play" class="view active" role="tabpanel">
+        <div class="puzzle-banner">
+          <div>
+            <h2 id="puzzle-title">Loading…</h2>
+            <p id="puzzle-meta" class="muted"></p>
+          </div>
+          <div class="toolbar">
+            <button id="btn-check" class="btn btn-primary" type="button">Check Grid</button>
+            <button id="btn-reveal-word" class="btn" type="button">Reveal Word</button>
+            <button id="btn-reveal-all" class="btn" type="button">Reveal All</button>
+            <button id="btn-reset" class="btn" type="button">Clear</button>
+          </div>
+        </div>
+
+        <div class="play-layout">
+          <div class="board-column">
+            <div class="active-clue-bar" id="active-clue-bar">
+              <span id="active-clue-id" class="clue-badge">—</span>
+              <span id="active-clue-text">Select a square to begin playing.</span>
+            </div>
+            <div id="grid" class="grid" role="grid" aria-label="9 by 9 crossword grid"></div>
+            <p id="status-line" class="status-line" aria-live="polite"></p>
+          </div>
+
+          <aside class="clues-column">
+            <div class="clue-group">
+              <h3>Across</h3>
+              <ul id="clues-across" class="clue-list"></ul>
+            </div>
+            <div class="clue-group">
+              <h3>Down</h3>
+              <ul id="clues-down" class="clue-list"></ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="view-replay" class="view" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h2>Persona Replay</h2>
+            <p class="muted">
+              Step through how each fixed persona played this puzzle without seeing the answer key.
+            </p>
+          </div>
+          <div class="persona-switch" id="persona-switch" role="group" aria-label="Choose persona"></div>
+        </div>
+
+        <div class="replay-layout">
+          <div class="board-column">
+            <div class="persona-metrics" id="persona-metrics"></div>
+            <div id="replay-grid" class="grid" aria-label="Persona replay crossword grid"></div>
+            <div class="replay-controls">
+              <button id="btn-step-start" class="btn" type="button">Start</button>
+              <button id="btn-step-prev" class="btn" type="button">← Prev</button>
+              <span id="step-indicator" class="step-indicator">Step 0 / 0</span>
+              <button id="btn-step-next" class="btn btn-primary" type="button">Next →</button>
+              <button id="btn-step-end" class="btn" type="button">End</button>
+            </div>
+          </div>
+
+          <aside class="attempts-column">
+            <h3>Turn-by-Turn Attempts</h3>
+            <ol id="attempt-log" class="attempt-log"></ol>
+          </aside>
+        </div>
+      </section>
+
+      <section id="view-learning" class="view" role="tabpanel" hidden>
+        <div class="section-head">
+          <div>
+            <h2>Self-Improvement Loop</h2>
+            <p class="muted">
+              Real 5-round training history from <code>logs/improvement_log.jsonl</code> and current
+              policy in <code>policies/creator_policy.json</code>.
+            </p>
+          </div>
+          <div id="policy-summary" class="policy-pill"></div>
+        </div>
+
+        <div class="chart-card">
+          <h3>Persona Scores Across Training Rounds (Target: 5–6 / 8)</h3>
+          <div id="score-chart" class="chart-wrap"></div>
+          <div class="legend">
+            <span><i class="swatch swatch-sports"></i> Sports fan (3 misses)</span>
+            <span><i class="swatch swatch-ent"></i> Entertainment fan (4 misses)</span>
+            <span><i class="swatch swatch-ca"></i> Current affairs fan (6 misses)</span>
+            <span><i class="swatch swatch-band"></i> Target band (5–6)</span>
+          </div>
+        </div>
+
+        <div class="learning-grid">
+          <div class="card">
+            <h3>Active Policy Lessons</h3>
+            <ul id="policy-lessons" class="lesson-list"></ul>
+          </div>
+          <div class="card">
+            <h3>Policy Parameters</h3>
+            <dl id="policy-params" class="param-list"></dl>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="round-table">
+            <thead>
+              <tr>
+                <th>Round</th>
+                <th>Date</th>
+                <th>Sports</th>
+                <th>Ent.</th>
+                <th>CA</th>
+                <th>Difficulty Change</th>
+                <th>Lessons Learned</th>
+              </tr>
+            </thead>
+            <tbody id="round-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
