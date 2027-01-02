@@ -2,52 +2,38 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-30",
   "grid": [
-    "#####C###",
-    "##RECORD#",
-    "#####W###",
-    "#G#RISKS#",
-    "#E#O###A#",
-    "#N#U###F#",
-    "MIRTH##E#",
-    "#U#####T#",
-    "#S###JOY#"
+    "#########",
+    "####L###G",
+    "KITTEN##E",
+    "####G###N",
+    "JOCKEY##I",
+    "##O#N#C#U",
+    "##W#DARTS",
+    "##S###A##",
+    "####ROBOT"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "COWS",
-      "clue": "Large domesticated animals often used metaphorically for exploitation.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
       "row": 2,
-      "col": 3,
-      "answer": "RECORD",
-      "clue": "The best performance or achievement in a specific category.",
-      "topic": "sports",
+      "col": 5,
+      "answer": "LEGEND",
+      "clue": "A person who has achieved fame or notoriety in a particular field.",
+      "topic": "entertainment",
       "source": {
-        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
-      "row": 4,
-      "col": 2,
+      "row": 2,
+      "col": 9,
       "answer": "GENIUS",
-      "clue": "Exceptional intellectual or creative power.",
+      "clue": "An exceptionally intelligent person or a display of brilliant creative power.",
       "topic": "entertainment",
       "source": {
         "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
@@ -56,72 +42,86 @@
       }
     },
     {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
-      "row": 4,
-      "col": 4,
-      "answer": "RISKS",
-      "clue": "Situations involving exposure to danger or the possibility of loss.",
-      "topic": "entertainment",
+      "row": 3,
+      "col": 1,
+      "answer": "KITTEN",
+      "clue": "A young feline, used here metaphorically to describe a soft touch in football.",
+      "topic": "sports",
       "source": {
-        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
-        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "ROUT",
-      "clue": "A decisive defeat or a disorderly retreat of a losing side.",
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "JOCKEY",
+      "clue": "A professional rider who competes in horse races.",
       "topic": "sports",
       "source": {
-        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "SAFETY",
-      "clue": "The condition of being protected from harm or danger.",
+      "row": 5,
+      "col": 3,
+      "answer": "COWS",
+      "clue": "Farm animals often associated with dairy production, used here in a derogatory metaphor.",
       "topic": "current_affairs",
       "source": {
-        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "MIRTH",
-      "clue": "Amusement, especially as expressed in laughter.",
-      "topic": "entertainment",
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "CRAB",
+      "clue": "A crustacean with a hard shell, also a nickname for a security official.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
-        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 6,
-      "answer": "JOY",
-      "clue": "A feeling of great pleasure or happiness often associated with a sport.",
+      "row": 7,
+      "col": 5,
+      "answer": "DARTS",
+      "clue": "A game of precision played with small, pointed projectiles aimed at a circular board.",
       "topic": "sports",
       "source": {
-        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "ROBOT",
+      "clue": "A machine capable of carrying out complex actions automatically.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
         "published_date": "2026-12-30"
       }
     }
@@ -131,75 +131,75 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "RECORD"
+          "word": "7A",
+          "guess": "DARTS"
         },
         {
           "word": "1D",
-          "guess": "COWS"
+          "guess": "LEGEND"
         },
         {
-          "word": "7A",
-          "guess": "JOY"
+          "word": "3A",
+          "guess": "KITTEN"
         },
         {
           "word": "4A",
-          "guess": "RISKS"
+          "guess": "JOCKEY"
         },
         {
-          "word": "3D",
-          "guess": "TALENT"
+          "word": "8A",
+          "guess": "ROBOT"
         },
         {
-          "word": "3D",
+          "word": "2D",
           "guess": "GENIUS"
         },
         {
-          "word": "4D",
-          "guess": "ROUT"
+          "word": "5D",
+          "guess": "COWS"
         },
         {
-          "word": "6A",
-          "guess": "MIRTH"
+          "word": "6D",
+          "guess": "CRAB"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "COWS"
+          "guess": "CELEBR"
         },
         {
-          "word": "2A",
-          "guess": "RECORD"
+          "word": "1D",
+          "guess": "LEGEND"
         },
         {
-          "word": "4A",
-          "guess": "RISKS"
+          "word": "7A",
+          "guess": "DARTS"
         },
         {
-          "word": "3D",
-          "guess": "TALENT"
-        },
-        {
-          "word": "3D",
+          "word": "2D",
           "guess": "GENIUS"
         },
         {
-          "word": "4D",
-          "guess": "ROUT"
+          "word": "3A",
+          "guess": "KITTEN"
         },
         {
-          "word": "6A",
-          "guess": "MIRTH"
+          "word": "4A",
+          "guess": "JOCKEY"
         },
         {
           "word": "5D",
-          "guess": "SAFETY"
+          "guess": "COWS"
+        },
+        {
+          "word": "6D",
+          "guess": "CRAB"
         }
       ],
       "gave_up": false,
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "MIRTH"
-        },
-        {
-          "word": "4A",
-          "guess": "RISKS"
-        },
-        {
-          "word": "2A",
-          "guess": "RECORD"
-        },
-        {
-          "word": "1D",
-          "guess": "COWS"
-        },
-        {
-          "word": "3D",
-          "guess": "GENIUS"
+          "word": "8A",
+          "guess": "ROBOT"
         },
         {
           "word": "7A",
-          "guess": "JOY"
+          "guess": "DARTS"
         },
         {
-          "word": "4D",
-          "guess": "ROUT"
+          "word": "6D",
+          "guess": "CRAB"
         },
         {
-          "word": "5D",
-          "guess": "SAFETY"
+          "word": "1D",
+          "guess": "CELEBR"
+        },
+        {
+          "word": "1D",
+          "guess": "STAR"
+        },
+        {
+          "word": "1D",
+          "guess": "LEGEND"
+        },
+        {
+          "word": "2D",
+          "guess": "GENIUS"
+        },
+        {
+          "word": "3A",
+          "guess": "KITTEN"
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     }
   ]
 }

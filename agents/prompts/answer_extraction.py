@@ -35,13 +35,21 @@ def build_extraction_prompt(
     spec = policy.difficulty.clue_specificity
     fam_guide = (
         "Use very common, everyday words."
-        if fam >= 0.65
-        else ("Use moderately familiar words." if fam >= 0.45 else "You may use challenging/niche words.")
+        if fam >= 0.70
+        else (
+            "Use moderately familiar news words (avoid trivial giveaways and avoid obscure surnames)."
+            if fam >= 0.45
+            else "Prefer sharper, less obvious domain-specific news terms (still real, grounded, and non-upsetting)."
+        )
     )
     clue_guide = (
         "Write direct, explicit factual clues with clear context."
-        if dir_ >= 0.65
-        else ("Write balanced clues." if dir_ >= 0.45 else "Write indirect/challenging clues.")
+        if dir_ >= 0.70
+        else (
+            "Write genuine crossword-style clues: concise and lightly indirect, not bare dictionary definitions."
+            if dir_ >= 0.45
+            else "Write challenging, indirect crossword clues with subtle phrasing and minimal hand-holding (still strictly factual)."
+        )
     )
 
     lines: list[str] = [

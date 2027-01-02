@@ -2,24 +2,24 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "######P##",
-    "######R##",
-    "#R###RIOT",
-    "#A####C#U",
-    "#CASTLE#X",
-    "#E#T####E",
-    "##ROBOT#D",
-    "###R####O",
-    "DRAMA####"
+    "RESORT###",
+    "I###O#T##",
+    "O###B#U##",
+    "T#D#O#X#D",
+    "#CASTLE#R",
+    "##R###D#A",
+    "##T#STORM",
+    "##S#####A",
+    "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 7,
-      "answer": "PRICE",
-      "clue": "The amount of money expected or required in payment.",
+      "col": 1,
+      "answer": "RESORT",
+      "clue": "A place designed for vacationers to relax, often featuring amenities like pools and beaches.",
       "topic": "current_affairs",
       "source": {
         "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
@@ -28,26 +28,12 @@
       }
     },
     {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
-      "row": 3,
-      "col": 2,
-      "answer": "RACE",
-      "clue": "A competition to see who is fastest or best.",
-      "topic": "sports",
-      "source": {
-        "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
-        "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 6,
+      "row": 1,
+      "col": 1,
       "answer": "RIOT",
-      "clue": "A violent public disturbance or a wild musical expression.",
+      "clue": "A chaotic disturbance, or a song title about personal rebellion.",
       "topic": "entertainment",
       "source": {
         "title": "Punk, class and creating a riot of one’s own | Letters",
@@ -56,54 +42,12 @@
       }
     },
     {
-      "id": "4D",
+      "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "TUXEDO",
-      "clue": "Formal evening wear often worn at weddings",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "CASTLE",
-      "clue": "A fortified building often used as a setting for reality television games.",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
-        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 4,
-      "answer": "STORM",
-      "clue": "A dramatic weather event often used as a plot device in thrillers",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
-        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
+      "row": 1,
+      "col": 5,
       "answer": "ROBOT",
-      "clue": "An automated machine, often associated with futuristic technology or science fiction.",
+      "clue": "An automated machine capable of carrying out complex actions, often associated with futuristic technology.",
       "topic": "current_affairs",
       "source": {
         "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
@@ -112,16 +56,72 @@
       }
     },
     {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TUXEDO",
+      "clue": "Formal evening wear often worn at weddings or black-tie events.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "DARTS",
+      "clue": "A game of precision often played in pubs, involving throwing small pointed missiles at a circular board.",
+      "topic": "sports",
+      "source": {
+        "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
       "answer": "DRAMA",
-      "clue": "A genre of television characterized by serious narrative and emotional conflict.",
+      "clue": "A genre of television or film characterized by serious tone and emotional conflict.",
       "topic": "entertainment",
       "source": {
         "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
         "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CASTLE",
+      "clue": "A fortified building often used as a setting for reality television competitions.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "STORM",
+      "clue": "A dramatic weather event often used in fiction to isolate characters and heighten tension.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
         "published_date": "2027-01-01"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "RACE"
-        },
-        {
-          "word": "1D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "3A",
-          "guess": "RIOT"
-        },
-        {
-          "word": "5A",
-          "guess": "CASTLE"
+          "word": "1A",
+          "guess": "RESORT"
         },
         {
           "word": "4D",
-          "guess": "TUXEDO"
+          "guess": "DARTS"
         },
         {
-          "word": "6D",
-          "guess": "STORM"
+          "word": "1D",
+          "guess": "RIOT"
         },
         {
-          "word": "7A",
+          "word": "2D",
           "guess": "ROBOT"
         },
         {
-          "word": "8A",
+          "word": "6A",
+          "guess": "CASTLE"
+        },
+        {
+          "word": "3D",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "7A",
+          "guess": "STORM"
+        },
+        {
+          "word": "5D",
           "guess": "DRAMA"
         }
       ],
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CASTLE"
-        },
-        {
-          "word": "7A",
-          "guess": "ROBOT"
+          "word": "1A",
+          "guess": "RESORT"
         },
         {
           "word": "1D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "3A",
           "guess": "RIOT"
         },
         {
           "word": "2D",
-          "guess": "RACE"
+          "guess": "ROBOT"
         },
         {
           "word": "4D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "3D",
           "guess": "TUXEDO"
         },
         {
-          "word": "8A",
-          "guess": "DRAMA"
+          "word": "6A",
+          "guess": "CASTLE"
         },
         {
-          "word": "6D",
+          "word": "7A",
           "guess": "STORM"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAMA"
         }
       ],
       "gave_up": false,
@@ -209,36 +209,36 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CASTLE"
-        },
-        {
-          "word": "7A",
-          "guess": "ROBOT"
+          "word": "1A",
+          "guess": "RESORT"
         },
         {
           "word": "1D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "3A",
           "guess": "RIOT"
         },
         {
           "word": "2D",
-          "guess": "RACE"
+          "guess": "ROBOT"
         },
         {
-          "word": "4D",
+          "word": "3D",
           "guess": "TUXEDO"
         },
         {
-          "word": "8A",
-          "guess": "DRAMA"
+          "word": "4D",
+          "guess": "DARTS"
         },
         {
-          "word": "6D",
+          "word": "6A",
+          "guess": "CASTLE"
+        },
+        {
+          "word": "7A",
           "guess": "STORM"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAMA"
         }
       ],
       "gave_up": false,

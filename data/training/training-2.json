@@ -2,42 +2,28 @@
   "puzzle_id": "training-2",
   "news_date": "2026-12-24",
   "grid": [
-    "BLOCKLIST",
-    "O####A###",
-    "A##G#D###",
-    "T##U#D###",
-    "#TRIBES##",
-    "###T#R#B#",
-    "##BADSHAH",
-    "###R###B#",
-    "####STAY#"
+    "#STOCKS##",
+    "##R#####T",
+    "##I#M#C#U",
+    "DUBAI#U#R",
+    "##E#R#S#K",
+    "####A#T#E",
+    "##FANTASY",
+    "####D#R##",
+    "VILLA#D##"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 1,
-      "answer": "BLOCKLIST",
-      "clue": "Restricted list of banned organizations",
+      "col": 2,
+      "answer": "STOCKS",
+      "clue": "Shares of ownership in a corporation.",
       "topic": "current_affairs",
       "source": {
-        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 1,
-      "answer": "BOAT",
-      "clue": "Watercraft vessel",
-      "topic": "entertainment",
-      "source": {
-        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
         "published_date": "2026-12-24"
       }
     },
@@ -45,37 +31,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "LADDERS",
-      "clue": "Equipment used by military divers to help extract trapped miners",
-      "topic": "current_affairs",
-      "source": {
-        "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "GUITAR",
-      "clue": "Six-stringed musical instrument",
-      "topic": "entertainment",
-      "source": {
-        "title": "The 10 best folk albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "TRIBES",
-      "clue": "Fearless debut reminded cricket observers of Alastair Cook",
+      "col": 3,
+      "answer": "TRIBE",
+      "clue": "Young cricketer whose debut drew comparisons to a legendary opener.",
       "topic": "sports",
       "source": {
         "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
@@ -84,40 +42,82 @@
       }
     },
     {
-      "id": "5D",
+      "id": "3D",
       "direction": "down",
-      "row": 6,
-      "col": 8,
-      "answer": "BABY",
-      "clue": "Very young infant",
+      "row": 2,
+      "col": 9,
+      "answer": "TURKEY",
+      "clue": "Nation that blocked a censorship watchdog's website.",
       "topic": "current_affairs",
       "source": {
-        "title": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+        "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MIRANDA",
+      "clue": "Comedian who hosts a festive mansion-based game show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "CUSTARD",
+      "clue": "A sweet, creamy dessert sauce often served with puddings.",
+      "topic": "other",
+      "source": {
+        "title": "Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/overstuffed-how-to-reduce-that-bloating-feeling-when-youre-too-full-at-christmas",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "BADSHAH",
-      "clue": "Title meaning king of kings used for a Bollywood superstar",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 1,
+      "answer": "DUBAI",
+      "clue": "City where a YouTuber's boxing career hit a wall.",
+      "topic": "sports",
       "source": {
-        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "7A",
       "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "FANTASY",
+      "clue": "An imaginative or dreamlike scenario that provides escapism.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
       "row": 9,
-      "col": 5,
-      "answer": "STAY",
-      "clue": "Remain in one place",
+      "col": 1,
+      "answer": "VILLA",
+      "clue": "Midlands club currently chasing Champions League qualification.",
       "topic": "sports",
       "source": {
         "title": "Premier League: 10 things to look out for this weekend",
@@ -131,98 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SHAHROKH"
+          "word": "1A",
+          "guess": "STOCKS"
         },
         {
           "word": "6A",
-          "guess": "SHAHROKH"
+          "guess": "DUBAI"
         },
         {
-          "word": "6A",
-          "guess": "SHAHRUKH"
+          "word": "2D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "8A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "8A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "7A",
+          "guess": "FANTASY"
+        },
+        {
+          "word": "3D",
+          "guess": "TURKEY"
+        },
+        {
+          "word": "4D",
+          "guess": "MIRANDA"
         }
       ],
-      "gave_up": true,
-      "words_solved": 0
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "BADSHAH"
-        },
-        {
           "word": "1A",
-          "guess": "BLACKLIST"
+          "guess": "STOCKS"
         },
         {
-          "word": "1A",
-          "guess": "BLOCKLIST"
-        },
-        {
-          "word": "3D",
-          "guess": "GUITAR"
-        },
-        {
-          "word": "7A",
-          "guess": "STAY"
-        },
-        {
-          "word": "4A",
+          "word": "2D",
           "guess": "TRIBE"
         },
         {
-          "word": "4A",
-          "guess": "SAHIBS"
+          "word": "6A",
+          "guess": "DUBAI"
         },
         {
-          "word": "4A",
-          "guess": "BALBIR"
+          "word": "4D",
+          "guess": "GUZKHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "MIRANDA"
+        },
+        {
+          "word": "3D",
+          "guess": "TURKEY"
+        },
+        {
+          "word": "7A",
+          "guess": "FANTASY"
+        },
+        {
+          "word": "5D",
+          "guess": "CUSTARD"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "BADSHAH"
+          "word": "1A",
+          "guess": "EQUITY"
         },
         {
-          "word": "4A",
+          "word": "1A",
+          "guess": "STOCKS"
+        },
+        {
+          "word": "2D",
           "guess": "TRIBE"
         },
         {
-          "word": "1A",
-          "guess": "PROSCRIBED"
+          "word": "6A",
+          "guess": "DUBAI"
         },
         {
-          "word": "4A",
-          "guess": "STRAFE"
+          "word": "3D",
+          "guess": "TURKEY"
         },
         {
-          "word": "1D",
-          "guess": "BOAT"
+          "word": "4D",
+          "guess": "MIRANDA"
         },
         {
-          "word": "4A",
-          "guess": "FEARSOME"
+          "word": "7A",
+          "guess": "FANTASY"
         },
         {
-          "word": "4A",
-          "guess": "BRAVE"
-        },
-        {
-          "word": "1A",
-          "guess": "BLACKLIST"
+          "word": "8A",
+          "guess": "ASTON"
         }
       ],
       "gave_up": false,
-      "words_solved": 2
+      "words_solved": 6
     }
   ]
 }

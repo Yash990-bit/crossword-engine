@@ -2,94 +2,24 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-31",
   "grid": [
-    "#V#PULSE#",
-    "#U####T##",
-    "#L##CLOUD",
-    "#G#B##R##",
-    "#ACADEMY#",
-    "#R#N#####",
-    "##STATUE#",
-    "###E#####",
-    "FEBRILE##"
+    "#MADRID##",
+    "######R##",
+    "#S##CRAZY",
+    "#T##H#M##",
+    "#ARSENAL#",
+    "#T##L####",
+    "#U##STING",
+    "#E##E####",
+    "####ASSET"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
       "col": 2,
-      "answer": "VULGAR",
-      "clue": "Lacking in taste or refinement; crude or offensive.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Second jobs may be a boon for MPs, but they are a lifeline for many | Letters",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/second-jobs-may-be-a-boon-for-mps-but-they-are-a-lifeline-for-many",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 1,
-      "col": 4,
-      "answer": "PULSE",
-      "clue": "A rhythmic beat or steady throb in music.",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
-        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "STORM",
-      "clue": "A period of intense public controversy or emotional turbulence.",
-      "topic": "sports",
-      "source": {
-        "title": "Five great Premier League free transfers, from Gullit to Okocha",
-        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "CLOUD",
-      "clue": "A state of uncertainty or gloom hanging over a situation.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-        "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "BANTER",
-      "clue": "Playful and friendly exchange of teasing remarks.",
-      "topic": "entertainment",
-      "source": {
-        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "ACADEMY",
-      "clue": "Place for training young talent",
+      "answer": "MADRID",
+      "clue": "Spanish capital side that secured the services of a 16-year-old academy prospect.",
       "topic": "sports",
       "source": {
         "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
@@ -98,12 +28,26 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DRAMA",
+      "clue": "Theatrical genre often associated with intense storytelling.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
       "answer": "STATUE",
-      "clue": "Still figure often found in a park",
+      "clue": "Motionless figure, used here to describe a batsman's stance.",
       "topic": "sports",
       "source": {
         "title": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
@@ -112,16 +56,72 @@
       }
     },
     {
-      "id": "8A",
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "CRAZY",
+      "clue": "Describes something wild, irrational, or highly unusual.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CHELSEA",
+      "clue": "West London team that signed Ruud Gullit in 1995.",
+      "topic": "sports",
+      "source": {
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ARSENAL",
+      "clue": "North London club that suffered a shock cup defeat to Fleetwood Town.",
+      "topic": "sports",
+      "source": {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "STING",
+      "clue": "Musician who once introduced himself to a songwriter at an industry dinner.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "FEBRILE",
-      "clue": "Characterized by nervous excitement or intense, restless activity.",
+      "col": 5,
+      "answer": "ASSET",
+      "clue": "A valuable item or resource owned by a person or organization.",
       "topic": "current_affairs",
       "source": {
-        "title": "Don’t fight the politics of division with further division | Letter",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/dont-fight-the-politics-of-division-with-further-division",
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
         "published_date": "2026-12-31"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "ACADEMY"
+          "word": "1A",
+          "guess": "MADRID"
         },
         {
-          "word": "2A",
-          "guess": "PULSE"
+          "word": "4D",
+          "guess": "CHELSEA"
         },
         {
-          "word": "7A",
-          "guess": "STATUE"
+          "word": "5A",
+          "guess": "ARSENAL"
         },
         {
-          "word": "1D",
-          "guess": "VULGAR"
+          "word": "4A",
+          "guess": "CRAZY"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAMA"
         },
         {
           "word": "3D",
-          "guess": "STORM"
+          "guess": "STATUE"
         },
         {
-          "word": "4A",
-          "guess": "GLOOM"
+          "word": "6A",
+          "guess": "STING"
         },
         {
-          "word": "4A",
-          "guess": "CLOUDY"
-        },
-        {
-          "word": "4A",
-          "guess": "CLOUD"
+          "word": "7A",
+          "guess": "ASSET"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PULSE"
+          "word": "1A",
+          "guess": "MADRID"
         },
         {
-          "word": "6A",
-          "guess": "ACADEMY"
+          "word": "4D",
+          "guess": "CHELSEA"
         },
         {
-          "word": "1D",
-          "guess": "VULGAR"
+          "word": "5A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAMA"
         },
         {
           "word": "3D",
-          "guess": "STORM"
-        },
-        {
-          "word": "5D",
-          "guess": "BANTER"
+          "guess": "STATUE"
         },
         {
           "word": "4A",
-          "guess": "GLOOM"
+          "guess": "CRAZY"
         },
         {
-          "word": "4A",
-          "guess": "CLOUD"
+          "word": "6A",
+          "guess": "STING"
         },
         {
           "word": "7A",
-          "guess": "STATUE"
+          "guess": "ASSET"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "1A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "5A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4A",
+          "guess": "CRAZY"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "3D",
           "guess": "STATUE"
         },
         {
           "word": "6A",
-          "guess": "ACADEMY"
+          "guess": "STING"
         },
         {
-          "word": "1D",
-          "guess": "VULGAR"
-        },
-        {
-          "word": "2A",
-          "guess": "TEMPO"
-        },
-        {
-          "word": "2A",
-          "guess": "PULSE"
-        },
-        {
-          "word": "3D",
-          "guess": "STORM"
-        },
-        {
-          "word": "4A",
-          "guess": "GLOOM"
-        },
-        {
-          "word": "4A",
-          "guess": "CLOUD"
+          "word": "7A",
+          "guess": "ASSET"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     }
   ]
 }

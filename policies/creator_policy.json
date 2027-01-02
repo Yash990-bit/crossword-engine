@@ -11,20 +11,16 @@
     "other": 0.25
   },
   "difficulty": {
-    "word_familiarity": 0.58,
-    "clue_directness": 0.58,
-    "clue_specificity": 0.58
+    "word_familiarity": 0.3,
+    "clue_directness": 0.3,
+    "clue_specificity": 0.3
   },
   "lessons": [
-    "Avoid overly specific current affairs contexts in clues like LADDERS to prevent unguessable blanks.",
-    "Ensure current affairs vocabulary has clearer cross-overs so current_affairs_fan solves more than two words.",
-    "Include more straightforward sports and current affairs entries so those personas reach the target of 5-6 solved.",
-    "Avoid overly specific niche trivia for general definitions like storms or Russian regions to prevent excessive miss streaks.",
-    "Broaden sports clues beyond specific tactical positional shifts of individual players to be more accessible.",
-    "Refine the clue for CHASE, as the frequent wrong guesses of STEEPLE and HURDLE indicate the definition pointed too strongly to steeperlechase.",
-    "Make entertainment and cinema-related clues slightly more accessible, as CINEMA and SPECIAL were missed by multiple personas.",
-    "Increase the difficulty of clues, as all personas solved every word without any wrong guesses.",
-    "Replace general definitions with more cryptic or wordplay-based clues to challenge experienced solvers.",
-    "Introduce more specific proper nouns or niche terminology to avoid universal accessibility."
+    "Provide more direct synonyms for sports and entertainment clues to reduce the high volume of wrong guesses from non-specialist personas.",
+    "Increase the difficulty of clues by using more abstract definitions or wordplay, as all personas solved every word with zero wrong guesses.",
+    "Introduce at least 2-3 niche or challenging terms to prevent perfect solve rates and better differentiate between persona knowledge bases.",
+    "Replace archaic or niche vocabulary like 'BUNKUM' with more common synonyms to prevent repeated wrong guesses.",
+    "Increase the number of sports-themed clues that rely on general knowledge rather than specific terminology to help the sports_fan persona.",
+    "Balance the difficulty by ensuring at least 50% of the clues are accessible to all personas, as currently, the entertainment_fan is solving significantly more than others."
   ]
 }

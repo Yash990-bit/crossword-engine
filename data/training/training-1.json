@@ -2,15 +2,15 @@
   "puzzle_id": "training-1",
   "news_date": "2026-12-23",
   "grid": [
-    "ARTETA###",
-    "##O######",
-    "CARMEL###",
-    "##B###K##",
-    "#FITCHET#",
-    "##T#H#R##",
-    "SETHI#R##",
-    "####P####",
-    "##COSMOS#"
+    "CHAMP####",
+    "A###O####",
+    "R#SENATE#",
+    "O#T#C#E#T",
+    "L#A#H#N#I",
+    "##D#O#T#M",
+    "##I###S#B",
+    "##U#####R",
+    "##MISTAKE"
   ],
   "words": [
     {
@@ -18,12 +18,26 @@
       "direction": "across",
       "row": 1,
       "col": 1,
-      "answer": "ARTETA",
-      "clue": "Arsenal manager Mikel",
+      "answer": "CHAMP",
+      "clue": "Titleholder of a sporting event",
       "topic": "sports",
       "source": {
-        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CAROL",
+      "clue": "Festive song often sung in December",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
         "published_date": "2026-12-23"
       }
     },
@@ -31,13 +45,13 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "TORBITT",
-      "clue": "Former political aide Matthew sentenced for fraud",
-      "topic": "current_affairs",
+      "col": 5,
+      "answer": "PONCHO",
+      "clue": "Garment worn by the Man With No Name",
+      "topic": "entertainment",
       "source": {
-        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
-        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
         "published_date": "2026-12-23"
       }
     },
@@ -45,65 +59,51 @@
       "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 1,
-      "answer": "CARMEL",
-      "clue": "California coastal city where Clint Eastwood served as mayor",
-      "topic": "entertainment",
+      "col": 3,
+      "answer": "SENATE",
+      "clue": "Legislative body proposed as a replacement",
+      "topic": "current_affairs",
       "source": {
-        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "STADIUM",
+      "clue": "Large venue for sports matches",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
+      "row": 3,
       "col": 7,
-      "answer": "KERR",
-      "clue": "Star striker Sam who returned to Chelsea",
-      "topic": "sports",
-      "source": {
-        "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "FITCHET",
-      "clue": "Methodist church minister Andy",
+      "answer": "TENTS",
+      "clue": "Temporary shelters",
       "topic": "current_affairs",
       "source": {
-        "title": "The Christmas story is a rebuttal to the hard right | Letter",
-        "url": "https://www.theguardian.com/world/2026/dec/23/the-christmas-story-is-a-rebuttal-to-the-hard-right",
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "CHIPS",
-      "clue": "Advanced semiconductor components central to US-China trade tensions",
-      "topic": "current_affairs",
-      "source": {
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "SETHI",
-      "clue": "Pakistani American vocalist Ali",
+      "row": 4,
+      "col": 9,
+      "answer": "TIMBRE",
+      "clue": "Quality of a musical sound",
       "topic": "entertainment",
       "source": {
         "title": "The 10 best global albums of 2026",
@@ -112,16 +112,16 @@
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
       "row": 9,
       "col": 3,
-      "answer": "COSMOS",
-      "clue": "Famous New York soccer club suspending operations",
+      "answer": "MISTAKE",
+      "clue": "Error in judgment or action",
       "topic": "sports",
       "source": {
-        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
         "published_date": "2026-12-23"
       }
     }
@@ -132,101 +132,117 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "ARTETA"
+          "guess": "WINNER"
+        },
+        {
+          "word": "1D",
+          "guess": "CAROL"
+        },
+        {
+          "word": "1A",
+          "guess": "CHAMP"
+        },
+        {
+          "word": "2D",
+          "guess": "PONCHO"
         },
         {
           "word": "3A",
-          "guess": "CARMEL"
+          "guess": "SENATE"
         },
         {
-          "word": "8A",
-          "guess": "COSMOS"
+          "word": "3D",
+          "guess": "STADIUM"
         },
         {
-          "word": "7A",
-          "guess": "AJAZ"
+          "word": "6A",
+          "guess": "MISTAKE"
         },
         {
-          "word": "7A",
-          "guess": "FAZAL"
-        },
-        {
-          "word": "7A",
-          "guess": "FAZIL"
+          "word": "4D",
+          "guess": "TENTS"
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "CAROL"
+        },
+        {
           "word": "1A",
-          "guess": "ARTETA"
+          "guess": "CHAMP"
+        },
+        {
+          "word": "2D",
+          "guess": "PONCHO"
         },
         {
           "word": "3A",
-          "guess": "CARMEL"
+          "guess": "SENATE"
         },
         {
-          "word": "2D",
-          "guess": "TAYLOR"
+          "word": "3D",
+          "guess": "STADIUM"
         },
         {
-          "word": "2D",
-          "guess": "TURNER"
+          "word": "6A",
+          "guess": "MISTAKE"
         },
         {
-          "word": "2D",
-          "guess": "TORRICE"
+          "word": "4D",
+          "guess": "TENTS"
         },
         {
-          "word": "2D",
-          "guess": "TARNAST"
+          "word": "5D",
+          "guess": "TIMBRE"
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "ARTETA"
+          "guess": "WINNER"
         },
         {
-          "word": "3A",
-          "guess": "CARMEL"
+          "word": "1D",
+          "guess": "CAROL"
+        },
+        {
+          "word": "1A",
+          "guess": "CHAMP"
         },
         {
           "word": "2D",
-          "guess": "TORBITT"
+          "guess": "PONCHO"
+        },
+        {
+          "word": "3A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "3D",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "MISTAKE"
         },
         {
           "word": "4D",
-          "guess": "KERR"
-        },
-        {
-          "word": "5A",
-          "guess": "FITCHET"
-        },
-        {
-          "word": "6D",
-          "guess": "CHIPS"
-        },
-        {
-          "word": "7A",
-          "guess": "AZIZI"
-        },
-        {
-          "word": "7A",
-          "guess": "ASANI"
+          "guess": "TENTS"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ]
 }

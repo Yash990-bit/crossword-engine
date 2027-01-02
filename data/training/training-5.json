@@ -2,94 +2,38 @@
   "puzzle_id": "training-5",
   "news_date": "2026-12-27",
   "grid": [
-    "D########",
-    "A########",
-    "R##PARTY#",
-    "T###D###V",
-    "STADIUM#O",
-    "##C#O###T",
-    "##T#SLADE",
-    "##O#####R",
-    "MIRROR##S"
+    "CANTEEN##",
+    "Y#######W",
+    "BUNKUM##H",
+    "O####A##I",
+    "R###ADIOS",
+    "G####N##P",
+    "#BANGER#E",
+    "#####S##R",
+    "##TUSSLE#"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CANTEEN",
+      "clue": "A place where staff or club members might grab a meal.",
+      "topic": "sports",
+      "source": {
+        "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
       "col": 1,
-      "answer": "DARTS",
-      "clue": "Sport played with boards and arrows.",
-      "topic": "sports",
-      "source": {
-        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "PARTY",
-      "clue": "A social gathering with music.",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
-        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "ADIOS",
-      "clue": "A Spanish-derived farewell often used informally to mean goodbye or the end of a situation.",
-      "topic": "sports",
-      "source": {
-        "title": "PDC world darts: Beau Greaves becomes first-ever woman to reach last 16, Luke Littler advances – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "VOTERS",
-      "clue": "People who cast ballots in an election.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "STADIUM",
-      "clue": "Large venue where the tragic crush occurred.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 3,
-      "answer": "ACTOR",
-      "clue": "A person who performs in films.",
+      "answer": "CYBORG",
+      "clue": "A fictional being that is part human and part machine.",
       "topic": "entertainment",
       "source": {
         "title": "Lance Henriksen obituary",
@@ -98,30 +42,86 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 5,
-      "answer": "SLADE",
-      "clue": "Surname of the Exeter rugby player who kicked a late penalty to win the match.",
-      "topic": "sports",
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "WHISPER",
+      "clue": "A very quiet or soft sound.",
+      "topic": "entertainment",
       "source": {
-        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
         "published_date": "2026-12-27"
       }
     },
     {
-      "id": "8A",
+      "id": "3A",
       "direction": "across",
-      "row": 9,
+      "row": 3,
       "col": 1,
-      "answer": "MIRROR",
-      "clue": "Reflective surface used for self-examination.",
+      "answer": "BUNKUM",
+      "clue": "Nonsense or empty talk.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "MADNESS",
+      "clue": "A state of chaotic or wild behavior.",
       "topic": "sports",
       "source": {
-        "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
-        "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+        "title": "NFL week 16 live: Ravens edge Browns, Panthers beat Steelers, Jets thrash Patriots – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "ADIOS",
+      "clue": "A Spanish farewell often used informally to signal the end of an encounter.",
+      "topic": "sports",
+      "source": {
+        "title": "PDC world darts: Beau Greaves becomes first-ever woman to reach last 16, Luke Littler advances – as it happened",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "BANGER",
+      "clue": "Slang for an exceptionally good or popular song.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "TUSSLE",
+      "clue": "A physical struggle or competitive encounter.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
         "published_date": "2026-12-27"
       }
     }
@@ -131,118 +131,106 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "CANTEEN"
+        },
+        {
           "word": "1D",
-          "guess": "DARTS"
+          "guess": "CYBORG"
         },
         {
-          "word": "5A",
-          "guess": "STADIUM"
+          "word": "3A",
+          "guess": "BOSH"
         },
         {
-          "word": "2A",
-          "guess": "PARTY"
+          "word": "3A",
+          "guess": "BALDER"
         },
         {
-          "word": "3D",
-          "guess": "ADIOS"
-        },
-        {
-          "word": "7A",
-          "guess": "SLADE"
-        },
-        {
-          "word": "4D",
-          "guess": "VOTERS"
-        },
-        {
-          "word": "8A",
-          "guess": "MIRROR"
-        },
-        {
-          "word": "6D",
-          "guess": "ACTOR"
+          "word": "3A",
+          "guess": "BULLSH"
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "CANTEEN"
+        },
+        {
           "word": "1D",
-          "guess": "DARTS"
+          "guess": "CYBORG"
+        },
+        {
+          "word": "3A",
+          "guess": "BUNKUM"
         },
         {
           "word": "5A",
-          "guess": "STADIUM"
-        },
-        {
-          "word": "2A",
-          "guess": "PARTY"
-        },
-        {
-          "word": "3D",
           "guess": "ADIOS"
         },
         {
-          "word": "7A",
-          "guess": "SLADE"
-        },
-        {
-          "word": "8A",
-          "guess": "MIRROR"
+          "word": "2D",
+          "guess": "WHISPER"
         },
         {
           "word": "4D",
-          "guess": "VOTERS"
+          "guess": "MADNESS"
         },
         {
-          "word": "6D",
-          "guess": "ACTOR"
+          "word": "6A",
+          "guess": "ANTHEM"
+        },
+        {
+          "word": "6A",
+          "guess": "BANGER"
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "SLADE"
+          "word": "1A",
+          "guess": "CANTEEN"
         },
         {
           "word": "1D",
-          "guess": "DARTS"
+          "guess": "CYBORG"
         },
         {
-          "word": "2A",
-          "guess": "PARTY"
+          "word": "3A",
+          "guess": "BOSHES"
         },
         {
-          "word": "3D",
-          "guess": "ADIOS"
+          "word": "3A",
+          "guess": "BALDER"
         },
         {
-          "word": "4D",
-          "guess": "VOTERS"
+          "word": "3A",
+          "guess": "BOSHES"
         },
         {
-          "word": "5A",
-          "guess": "STADIUM"
+          "word": "3A",
+          "guess": "BOSHES"
         },
         {
-          "word": "8A",
-          "guess": "MIRROR"
+          "word": "3A",
+          "guess": "BOSHES"
         },
         {
-          "word": "6D",
-          "guess": "ACTOR"
+          "word": "3A",
+          "guess": "BOSHES"
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 2
     }
   ]
 }

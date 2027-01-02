@@ -2,28 +2,28 @@
   "puzzle_id": "training-4",
   "news_date": "2026-12-26",
   "grid": [
-    "#CHASE###",
-    "##E######",
-    "BRINE##C#",
-    "##S##C#O#",
-    "#STADIUM#",
-    "#####N#E#",
-    "#STAGE#D#",
-    "#####M#Y#",
-    "SPECIAL##"
+    "S###C####",
+    "TRUCE#P#C",
+    "U###L#O#R",
+    "D###L#L#I",
+    "I#STADIUM",
+    "O#I#R#C#E",
+    "##E###E##",
+    "##G######",
+    "#DEFENCE#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "CHASE",
-      "clue": "A type of horse race featuring jumping obstacles",
-      "topic": "sports",
+      "col": 1,
+      "answer": "STUDIO",
+      "clue": "Place where music is recorded",
+      "topic": "entertainment",
       "source": {
-        "title": "Lulamba wins King George VI Chase at Kempton: Boxing Day horse racing – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/26/king-george-vi-chase-kempton-boxing-day-horse-racing-live",
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
         "published_date": "2026-12-26"
       }
     },
@@ -31,9 +31,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "HEIST",
-      "clue": "A major and daring theft of valuable goods",
+      "col": 5,
+      "answer": "CELLAR",
+      "clue": "Underground storage for wine",
       "topic": "current_affairs",
       "source": {
         "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
@@ -44,42 +44,42 @@
     {
       "id": "3A",
       "direction": "across",
-      "row": 3,
+      "row": 2,
       "col": 1,
-      "answer": "BRINE",
-      "clue": "Salty liquid used for preserving or flavoring pickles",
+      "answer": "TRUCE",
+      "clue": "Temporary cessation of hostilities",
       "topic": "current_affairs",
       "source": {
-        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "COMEDY",
-      "clue": "A lighthearted film or show designed to make audiences laugh",
-      "topic": "entertainment",
+      "row": 2,
+      "col": 7,
+      "answer": "POLICE",
+      "clue": "To maintain order or enforce rules",
+      "topic": "sports",
       "source": {
-        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "title": "Hull City 1-1 Liverpool: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "CINEMA",
-      "clue": "A theater where films are screened for public viewing",
+      "row": 2,
+      "col": 9,
+      "answer": "CRIME",
+      "clue": "Genre involving detectives and mysteries",
       "topic": "entertainment",
       "source": {
-        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
-        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
         "published_date": "2026-12-26"
       }
     },
@@ -87,9 +87,9 @@
       "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 2,
+      "col": 3,
       "answer": "STADIUM",
-      "clue": "Large sports arena where fans gather for matches",
+      "clue": "Large venue for a sporting spectacle",
       "topic": "sports",
       "source": {
         "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
@@ -98,30 +98,30 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "STAGE",
-      "clue": "The raised platform where theatrical performances take place",
-      "topic": "entertainment",
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SIEGE",
+      "clue": "Military blockade of a city",
+      "topic": "current_affairs",
       "source": {
-        "title": "The 21 best theatre, musicals, dance and opera shows in Australia in 2026",
-        "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/27/the-21-best-theatre-musicals-dance-and-opera-shows-in-australia-in-2026",
+        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "8A",
+      "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "SPECIAL",
-      "clue": "A one-off television broadcast for a festive occasion",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "DEFENCE",
+      "clue": "The back line of a team tasked with preventing goals",
+      "topic": "sports",
       "source": {
-        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
         "published_date": "2026-12-26"
       }
     }
@@ -131,20 +131,16 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "STEEPLE"
+          "word": "7A",
+          "guess": "DEFENCE"
         },
         {
           "word": "3A",
-          "guess": "BRINE"
+          "guess": "TRUCE"
         },
         {
-          "word": "1A",
-          "guess": "HURDL"
-        },
-        {
-          "word": "1A",
-          "guess": "CHASE"
+          "word": "1D",
+          "guess": "STUDIO"
         },
         {
           "word": "6A",
@@ -152,97 +148,101 @@
         },
         {
           "word": "2D",
-          "guess": "HAIST"
+          "guess": "CELLAR"
         },
         {
-          "word": "2D",
-          "guess": "HEIST"
+          "word": "4D",
+          "guess": "POLICE"
         },
         {
-          "word": "7A",
-          "guess": "STAGE"
+          "word": "5D",
+          "guess": "CRIME"
+        },
+        {
+          "word": "6D",
+          "guess": "SIEGE"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "STEEPLE"
-        },
-        {
           "word": "2D",
-          "guess": "HEIST"
+          "guess": "CELLAR"
         },
         {
           "word": "3A",
-          "guess": "BRINE"
+          "guess": "TRUCE"
         },
         {
-          "word": "1A",
-          "guess": "HURDLE"
+          "word": "1D",
+          "guess": "STUDIO"
         },
         {
-          "word": "1A",
-          "guess": "CHASE"
-        },
-        {
-          "word": "4D",
-          "guess": "COMEDY"
-        },
-        {
-          "word": "5D",
-          "guess": "CINEMA"
+          "word": "7A",
+          "guess": "DEFENCE"
         },
         {
           "word": "6A",
           "guess": "STADIUM"
+        },
+        {
+          "word": "4D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "5D",
+          "guess": "CRIME"
+        },
+        {
+          "word": "6D",
+          "guess": "SIEGE"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "STEEPLE"
-        },
-        {
-          "word": "1A",
-          "guess": "HURDLE"
-        },
-        {
-          "word": "1A",
-          "guess": "CHASE"
-        },
-        {
-          "word": "2D",
-          "guess": "HEIST"
+          "word": "1D",
+          "guess": "STUDIO"
         },
         {
           "word": "3A",
-          "guess": "BRINE"
+          "guess": "TRUCE"
         },
         {
-          "word": "8A",
-          "guess": "SPECIAL"
+          "word": "2D",
+          "guess": "CELLAR"
+        },
+        {
+          "word": "6A",
+          "guess": "STADIUM"
         },
         {
           "word": "7A",
-          "guess": "STAGE"
+          "guess": "DEFENCE"
         },
         {
           "word": "4D",
-          "guess": "COMEDY"
+          "guess": "POLICE"
+        },
+        {
+          "word": "5D",
+          "guess": "CRIME"
+        },
+        {
+          "word": "6D",
+          "guess": "SIEGE"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     }
   ]
 }

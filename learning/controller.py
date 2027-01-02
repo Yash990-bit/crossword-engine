@@ -27,7 +27,7 @@ class LearningController:
             if clean and clean not in merged_lessons:
                 merged_lessons.append(clean)
                 added_lessons.append(clean)
-        merged_lessons = merged_lessons[-10:]
+        merged_lessons = merged_lessons[-6:]
 
         delta = 0.0
         reason = ""

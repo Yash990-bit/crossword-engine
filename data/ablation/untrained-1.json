@@ -2,38 +2,24 @@
   "puzzle_id": "untrained-1",
   "news_date": "2026-12-30",
   "grid": [
-    "S######G#",
-    "A#CASINO#",
-    "F#R####A#",
-    "E#E#H##L#",
-    "THERAPY##",
-    "Y#D#M####",
-    "####MIRTH",
-    "####E####",
-    "ACTOR####"
+    "########G",
+    "#R###K##O",
+    "#O##PIZZA",
+    "#U#D#T##L",
+    "#TRAITOR#",
+    "###R#E#I#",
+    "###T#N#S#",
+    "COWS###K#",
+    "#######S#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "SAFETY",
-      "clue": "Condition of being protected from harm",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
+      "col": 9,
       "answer": "GOAL",
-      "clue": "Point scored in football",
+      "clue": "Objective in football or a point scored",
       "topic": "sports",
       "source": {
         "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
@@ -42,12 +28,40 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
+      "id": "2D",
+      "direction": "down",
       "row": 2,
-      "col": 3,
-      "answer": "CASINO",
-      "clue": "Venue famous for all-nighter music events",
+      "col": 2,
+      "answer": "ROUT",
+      "clue": "A decisive and overwhelming defeat",
+      "topic": "sports",
+      "source": {
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "KITTEN",
+      "clue": "Young feline often used in metaphors for softness",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+        "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "PIZZA",
+      "clue": "Popular Italian dish often served with cheese and tomato",
       "topic": "entertainment",
       "source": {
         "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
@@ -56,40 +70,26 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "CREED",
-      "clue": "A system of Christian or other religious belief",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Humanism isn’t the same as human exceptionalism | Letters",
-        "url": "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "4D",
+      "id": "5D",
       "direction": "down",
       "row": 4,
-      "col": 5,
-      "answer": "HAMMER",
-      "clue": "Tool used for striking or a heavy blow",
+      "col": 4,
+      "answer": "DARTS",
+      "clue": "Pub game played with arrows and a circular board",
       "topic": "sports",
       "source": {
-        "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-        "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "5A",
+      "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 1,
-      "answer": "THERAPY",
-      "clue": "Treatment intended to relieve or heal",
+      "col": 2,
+      "answer": "TRAITOR",
+      "clue": "Deceptive person or a popular reality TV show",
       "topic": "entertainment",
       "source": {
         "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
@@ -98,30 +98,30 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 5,
-      "answer": "MIRTH",
-      "clue": "Amusement, especially as expressed in laughter",
-      "topic": "entertainment",
-      "source": {
-        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
-        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "ACTOR",
-      "clue": "Professional performer in films",
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "RISKS",
+      "clue": "Actions that might lead to danger or loss",
       "topic": "entertainment",
       "source": {
         "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
         "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "COWS",
+      "clue": "Farm animals often associated with milk production",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published_date": "2026-12-30"
       }
     }
@@ -131,114 +131,110 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
+          "word": "1D",
           "guess": "GOAL"
         },
         {
-          "word": "3A",
-          "guess": "CASINO"
-        },
-        {
-          "word": "7A",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "6A",
-          "guess": "MIRTH"
-        },
-        {
-          "word": "5A",
-          "guess": "REMEDY"
-        },
-        {
-          "word": "5A",
-          "guess": "THERAPY"
-        },
-        {
-          "word": "1D",
-          "guess": "SAFETY"
+          "word": "4A",
+          "guess": "PIZZA"
         },
         {
           "word": "3D",
-          "guess": "CREED"
+          "guess": "KITTEN"
+        },
+        {
+          "word": "5D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPOSTER"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPOSTR"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPOSTA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "COWS"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAITOR"
+        },
+        {
+          "word": "4A",
+          "guess": "PASTA"
+        },
+        {
+          "word": "4A",
+          "guess": "PIZZA"
+        },
+        {
+          "word": "1D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "2D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "3D",
+          "guess": "KITTEN"
+        },
+        {
+          "word": "5D",
+          "guess": "DARTS"
         }
       ],
       "gave_up": false,
       "words_solved": 7
     },
     {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "7A",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "6A",
-          "guess": "MIRTH"
-        },
-        {
-          "word": "1D",
-          "guess": "SAFETY"
-        },
-        {
-          "word": "2D",
-          "guess": "GOAL"
-        },
-        {
-          "word": "5A",
-          "guess": "THERAPY"
-        },
-        {
-          "word": "3A",
-          "guess": "CASINO"
-        },
-        {
-          "word": "3D",
-          "guess": "CREED"
-        },
-        {
-          "word": "4D",
-          "guess": "HAMMER"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 8
-    },
-    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "SAFETY"
-        },
-        {
-          "word": "3A",
-          "guess": "CASINO"
-        },
-        {
-          "word": "7A",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "5A",
-          "guess": "THERAPY"
-        },
-        {
-          "word": "6A",
-          "guess": "MIRTH"
-        },
-        {
-          "word": "2D",
-          "guess": "GOAL"
+          "word": "8A",
+          "guess": "COWS"
         },
         {
           "word": "3D",
-          "guess": "CREED"
+          "guess": "KITTEN"
         },
         {
-          "word": "4D",
-          "guess": "HAMMER"
+          "word": "4A",
+          "guess": "PIZZA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "1D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "5D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "6A",
+          "guess": "TRAITOR"
+        },
+        {
+          "word": "7D",
+          "guess": "RISKS"
         }
       ],
       "gave_up": false,

@@ -2,38 +2,66 @@
   "puzzle_id": "training-3",
   "news_date": "2026-12-25",
   "grid": [
-    "THERMOS##",
-    "######I##",
-    "#WHAM#B#S",
-    "E###I#E#E",
-    "THUNDER#A",
-    "H###W#I#N",
-    "I###I#A#C",
-    "C#DEFENCE",
-    "S###E####"
+    "###FLUID#",
+    "###L#####",
+    "#P#APRON#",
+    "#E#N#####",
+    "BANKRUPT#",
+    "#N#####R#",
+    "#U#RIBBON",
+    "#T#####U#",
+    "#S##FEAT#"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 1,
-      "answer": "THERMOS",
-      "clue": "Mug of tea container chosen by Clare Balding as a castaway",
-      "topic": "entertainment",
+      "col": 4,
+      "answer": "FLUID",
+      "clue": "Descriptive of a team's adaptable nature or a situation that is constantly changing.",
+      "topic": "sports",
       "source": {
-        "title": "Clare Balding will give a new lease of life to Desert Island Discs | Letters",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FLANK",
+      "clue": "A side or edge of a military defensive line.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "SIBERIAN",
-      "clue": "Adjective for the remote Russian town facing increased wildlife threats",
+      "row": 3,
+      "col": 2,
+      "answer": "PEANUTS",
+      "clue": "Small change, or a dismissive term for an insufficient sum of money.",
+      "topic": "sports",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "APRON",
+      "clue": "Protective garment worn by a blacksmith, or a feature on a town's coat of arms.",
       "topic": "current_affairs",
       "source": {
         "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
@@ -42,26 +70,26 @@
       }
     },
     {
-      "id": "3A",
+      "id": "4A",
       "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "WHAM",
-      "clue": "Pop duo behind the festive classic Last Christmas",
-      "topic": "entertainment",
+      "row": 5,
+      "col": 1,
+      "answer": "BANKRUPT",
+      "clue": "Financial state that forced a Swiss football club to reform in 2003.",
+      "topic": "sports",
       "source": {
-        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "4D",
+      "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "MIDWIFE",
-      "clue": "Popular BBC festive TV series following nuns and nurses in Poplar",
+      "row": 5,
+      "col": 8,
+      "answer": "TROUT",
+      "clue": "A freshwater fish used in a culinary comparison regarding festive television traditions.",
       "topic": "entertainment",
       "source": {
         "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
@@ -70,58 +98,30 @@
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "SEANCE",
-      "clue": "Gathering attended in A Haunting in Venice",
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "RIBBON",
+      "clue": "A decorative strip of fabric often used to wrap gifts or adorn festive items.",
       "topic": "entertainment",
       "source": {
-        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "ETHICS",
-      "clue": "Systems of human-made rules embedded in cultures",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Feelings of empathy may be vital, but they are not necessarily rational | Letters",
-        "url": "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "THUNDER",
-      "clue": "Fast-moving storms faced by offshore sailors",
-      "topic": "sports",
+      "row": 9,
+      "col": 5,
+      "answer": "FEAT",
+      "clue": "An impressive achievement or notable accomplishment.",
+      "topic": "entertainment",
       "source": {
-        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 3,
-      "answer": "DEFENCE",
-      "clue": "Area where Szoboszlai was shifted by Arne Slot",
-      "topic": "sports",
-      "source": {
-        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
         "published_date": "2026-12-25"
       }
     }
@@ -131,98 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "8A",
-          "guess": "DEFENCE"
-        },
-        {
-          "word": "7A",
-          "guess": "SQUALLS"
+          "word": "4A",
+          "guess": "BANKRUPT"
         },
         {
           "word": "1A",
-          "guess": "TEAPOT"
+          "guess": "FLUID"
+        },
+        {
+          "word": "1D",
+          "guess": "FLANK"
+        },
+        {
+          "word": "2D",
+          "guess": "PEANUTS"
+        },
+        {
+          "word": "3A",
+          "guess": "APRON"
+        },
+        {
+          "word": "6A",
+          "guess": "RIBBON"
         },
         {
           "word": "7A",
-          "guess": "TEMPEST"
+          "guess": "FEAT"
+        },
+        {
+          "word": "5D",
+          "guess": "TROUT"
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "WHAM"
-        },
-        {
           "word": "1A",
-          "guess": "THERMOS"
+          "guess": "FLUID"
         },
         {
-          "word": "8A",
-          "guess": "DEFENCE"
+          "word": "4A",
+          "guess": "INSOLVENCY"
         },
         {
-          "word": "4D",
-          "guess": "MIDWIFE"
+          "word": "4A",
+          "guess": "BANKRUPT"
+        },
+        {
+          "word": "1D",
+          "guess": "FLANK"
+        },
+        {
+          "word": "3A",
+          "guess": "APRON"
+        },
+        {
+          "word": "6A",
+          "guess": "RIBBON"
         },
         {
           "word": "2D",
-          "guess": "SIBERIAN"
+          "guess": "PENNIES"
         },
         {
           "word": "7A",
-          "guess": "SQUALLER"
-        },
-        {
-          "word": "7A",
-          "guess": "SQUALLY"
-        },
-        {
-          "word": "7A",
-          "guess": ""
+          "guess": "FEAT"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "WHAM"
+          "word": "4A",
+          "guess": "INSOLVENCY"
+        },
+        {
+          "word": "4A",
+          "guess": "BANKRUPT"
         },
         {
           "word": "1A",
-          "guess": "TEAPOT"
+          "guess": "FLUID"
         },
         {
-          "word": "1A",
-          "guess": "MUG"
-        },
-        {
-          "word": "8A",
-          "guess": "MIDFIELD"
-        },
-        {
-          "word": "8A",
-          "guess": "CENTRAL"
-        },
-        {
-          "word": "7A",
-          "guess": "SQUALLS"
+          "word": "1D",
+          "guess": "FLANK"
         },
         {
           "word": "2D",
-          "guess": "NORILSK"
+          "guess": "PITTANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "PITTANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "PITTANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "PITTANCE"
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 3
     }
   ]
 }
