@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python3 -m ui.build_static",
+  "outputDirectory": "ui/dist",
+  "rewrites": [
+    { "source": "/api/overview", "destination": "/api/overview.json" },
+    { "source": "/api/puzzle/:id", "destination": "/api/puzzle/:id.json" }
+  ]
+}
